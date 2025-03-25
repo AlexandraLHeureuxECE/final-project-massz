@@ -4,3 +4,9 @@ Logs/
 UserSettings/
 *.csproj
 *.sln
+Library/
+Temp/
+Logs/
+UserSettings/
+*.csproj
+*.sln
