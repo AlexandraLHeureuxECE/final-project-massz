@@ -402,6 +402,12 @@
 "Assets/CameraBehaviour.cs"
 "Assets/CharacterBehaviour.cs"
 "Assets/Mini Simple Characters Skeleton Demo/Readme/Scripts/Readme.cs"
+"Assets/Scripts/CoinTEST.cs"
+"Assets/Scripts/CoinUI.cs"
+"Assets/Scripts/CollectableCoin.cs"
+"Assets/Scripts/EnemyCollision.cs"
+"Assets/Scripts/GhostInteraction.cs"
+"Assets/Scripts/ProgressionManager.cs"
 -langversion:9.0
 /deterministic
 /optimize+

@@ -1,0 +1,356 @@
+Using pre-set license
+Built from '6000.0/staging' branch; Version is '6000.0.36f1 (9fe3b5f71dbb) revision 10478517'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Core' Language: 'en' Physical Memory: 16077 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.36f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+C:/Documents/final-project-massz
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+58470
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+Successfully changed project path to: C:/Documents/final-project-massz
+C:/Documents/final-project-massz
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [23152]  Target information:
+
+Player connection [23152]  * "[IP] 192.168.2.171 [Port] 0 [Flags] 2 [Guid] 4098856691 [EditorId] 4098856691 [Version] 1048832 [Id] WindowsEditor(7,Abdullah-Imran) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23152] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23152] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.61 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.36f1 (9fe3b5f71dbb)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Documents/final-project-massz/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Iris(R) Xe Graphics (ID=0x46a6)
+    Vendor:   Intel
+    VRAM:     8038 MB
+    Driver:   31.0.101.4255
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56696
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003655 seconds.
+- Loaded All Assemblies, in  0.531 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.451 seconds
+Domain Reload Profiling: 980ms
+	BeginReloadAssembly (195ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (204ms)
+		LoadAssemblies (193ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (200ms)
+			TypeCache.Refresh (198ms)
+				TypeCache.ScanAssembly (179ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (452ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (398ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (40ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (72ms)
+			ProcessInitializeOnLoadAttributes (208ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.918 seconds
+Refreshing native plugins compatible for Editor in 1.19 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.795 seconds
+Domain Reload Profiling: 1710ms
+	BeginReloadAssembly (233ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (39ms)
+	RebuildCommonClasses (49ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (49ms)
+	LoadAllAssembliesAndSetupDomain (569ms)
+		LoadAssemblies (444ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (267ms)
+			TypeCache.Refresh (215ms)
+				TypeCache.ScanAssembly (197ms)
+			BuildScriptInfoCaches (40ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (796ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (657ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (115ms)
+			ProcessInitializeOnLoadAttributes (497ms)
+			ProcessInitializeOnLoadMethodAttributes (31ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3698 unused Assets / (1.7 MB). Loaded Objects now: 4220.
+Memory consumption went from 115.0 MB to 113.4 MB.
+Total: 7.336400 ms (FindLiveObjects: 0.394900 ms CreateObjectMapping: 0.303300 ms MarkObjects: 4.956400 ms  DeleteObjects: 1.679800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 30385.867330 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/green bin.001.mat
+  artifactKey: Guid(7464f4d61dd8b3848946fbddc0631bc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GeeZyyGames/Forest/materials/green bin.001.mat using Guid(7464f4d61dd8b3848946fbddc0631bc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9cfc44dd33d52ec072fea20682da403b') in 0.3484894 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.006 1.mat
+  artifactKey: Guid(0b72c5c96081c624a9df2664cee003b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.006 1.mat using Guid(0b72c5c96081c624a9df2664cee003b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9ba370c26a46042eb47331a28eb2fd0') in 0.0308419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.035.mat
+  artifactKey: Guid(0e9bcd8b30f29444598f7a9a0b3a3e54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.035.mat using Guid(0e9bcd8b30f29444598f7a9a0b3a3e54) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9c6b34b88393164378ebf4019a3da48') in 0.0292763 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000679 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/wood.003 1.mat
+  artifactKey: Guid(a539a325b4f5ebb4da9839f1f8622eaa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GeeZyyGames/Forest/materials/wood.003 1.mat using Guid(a539a325b4f5ebb4da9839f1f8622eaa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9eb9a1924625618d1e9cb16c5e33fe46') in 0.0425589 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000180 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.002.mat
+  artifactKey: Guid(37f5743aa2ce7d24fbb4ee02344f6f20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.002.mat using Guid(37f5743aa2ce7d24fbb4ee02344f6f20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1801105b53bca091eaa549e34057288e') in 0.0357268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.760 seconds
+Refreshing native plugins compatible for Editor in 1.32 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.011 seconds
+Domain Reload Profiling: 1771ms
+	BeginReloadAssembly (240ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (47ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (421ms)
+		LoadAssemblies (369ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (182ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (162ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1012ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (810ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (148ms)
+			ProcessInitializeOnLoadAttributes (602ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 1.34 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3696 unused Assets / (0.9 MB). Loaded Objects now: 4264.
+Memory consumption went from 114.2 MB to 113.3 MB.
+Total: 9.982500 ms (FindLiveObjects: 0.441600 ms CreateObjectMapping: 0.339800 ms MarkObjects: 7.497700 ms  DeleteObjects: 1.700700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 504.992289 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/base.prefab
+  artifactKey: Guid(57990484f845dd54b865c731e0756f04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GeeZyyGames/Winter/prefab/base.prefab using Guid(57990484f845dd54b865c731e0756f04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '58fdf423b88063609d02b41b942d9032') in 0.1469752 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bush 1 Variant.prefab
+  artifactKey: Guid(d8a60d3a6eb8649418ebb0c4e94aeed9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bush 1 Variant.prefab using Guid(d8a60d3a6eb8649418ebb0c4e94aeed9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b8bb97c250510aa3bf17f4f528d3cd6') in 0.0299423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bridge Variant.prefab
+  artifactKey: Guid(1ca8d044f085ee6429aaa4f143b43065) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bridge Variant.prefab using Guid(1ca8d044f085ee6429aaa4f143b43065) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '37cb4ccefea1baa875ed677e0105c2e2') in 0.0387007 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/fence posts Variant.prefab
+  artifactKey: Guid(2be7ac42a9d3fe34c85a20ac6e036940) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/fence posts Variant.prefab using Guid(2be7ac42a9d3fe34c85a20ac6e036940) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9989ece870fd99577eb45cced09ac8e9') in 0.0353011 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/fence Variant.prefab
+  artifactKey: Guid(c0a81d9535c0d074f8d7ba83a75f1c24) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/fence Variant.prefab using Guid(c0a81d9535c0d074f8d7ba83a75f1c24) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '41161b633dd5817a516394e833d22f78') in 0.0323201 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/berry bush 1 Variant.prefab
+  artifactKey: Guid(0c7636e4bd0423e4494674cb7340634a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/berry bush 1 Variant.prefab using Guid(0c7636e4bd0423e4494674cb7340634a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f2fe24fc9fe85356d9f4cc063a05eb6b') in 0.0338396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/LowPoly Environment Pack/Prefabs/Bush_3.prefab
+  artifactKey: Guid(27ce25370e5628e4097b7cb95b3a151d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LowPoly Environment Pack/Prefabs/Bush_3.prefab using Guid(27ce25370e5628e4097b7cb95b3a151d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3dc95b480d7137cc52a246d3af585996') in 0.0435915 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bush 2 Variant.prefab
+  artifactKey: Guid(2150595b51b613b43938665fb32debe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bush 2 Variant.prefab using Guid(2150595b51b613b43938665fb32debe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb33dedc37208b12fddf0e319cd922a0') in 0.0403458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/Broken Wall Variant.prefab
+  artifactKey: Guid(b0196b47bc767184d8b12e110501bbf8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/Broken Wall Variant.prefab using Guid(b0196b47bc767184d8b12e110501bbf8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f63893e6198217be6b60d96a906db392') in 0.0394373 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/berry bush 2 Variant.prefab
+  artifactKey: Guid(95287f03e6d235a439d4368170f27398) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/berry bush 2 Variant.prefab using Guid(95287f03e6d235a439d4368170f27398) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6ccf05545a2ea0168366dcb350596b29') in 0.0374289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
