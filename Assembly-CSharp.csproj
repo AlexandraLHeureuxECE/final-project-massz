@@ -47,18 +47,27 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\CameraBehaviour.cs" />
+    <Compile Include="Assets\Turn-based-combat-master\Turn-based combat\Assets\BattleHUD.cs" />
+    <Compile Include="Assets\Turn-based-combat-master\Turn-based combat\Assets\Unit.cs" />
+    <Compile Include="Assets\Enemy.cs" />
+    <Compile Include="Assets\LavaBehaviour.cs" />
     <Compile Include="Assets\CharacterBehaviour.cs" />
+    <Compile Include="Assets\Turn-based-combat-master\Turn-based combat\Assets\BattleSystem.cs" />
     <Compile Include="Assets\Mini Simple Characters Skeleton Demo\Readme\Scripts\Readme.cs" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader" />
+    <None Include="Assets\Turn-based-combat-master\Turn-based combat\ProjectSettings\ProjectVersion.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
     <None Include="Assets\Polytope Studio\Lowpoly_Environments\Sources\Shaders\PT_Vegetation_Plants_Shader.shader" />
     <None Include="Assets\Nature Low-Poly Pack By TexTheMess\Documentation.txt" />
+    <None Include="Assets\Julien Tonsuso\Modular Fantasy Bridges\README.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
+    <None Include="Assets\Turn-based-combat-master\Turn-based combat\Packages\manifest.json" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
     <None Include="Assets\Polytope Studio\Lowpoly_Village\Sources\Shaders\PT_Buildings_Shader_PBR.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\Medieval Bridge\Shaders\Double sided.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl" />
     <None Include="Assets\Polytope Studio\Lowpoly_Environments\Sources\Shaders\PT_Vegetation_Opaque_Shader.shader" />
     <None Include="Assets\Polytope Studio\Lowpoly_Environments\Sources\Shaders\PT_Vegetation_Foliage_Shader.shader" />
@@ -73,8 +82,10 @@
     <None Include="Assets\Polytope Studio\Lowpoly_Environments\Sources\Shaders\PT_Water_Shader.shader" />
     <None Include="Assets\Polytope Studio\Lowpoly_Environments\Sources\Shaders\PT_Vegetation_Flowers_Shader.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
+    <None Include="Assets\greyRoadStudio\LowPolyTreePack\readme.txt" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\Shaders\ShaderPack.txt" />
     <None Include="Assets\Tivan\README.txt" />
     <None Include="Assets\Polytope Studio\Lowpoly_Environments\Sources\Shaders\PT_Rock_Shader.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
@@ -812,6 +823,9 @@
     <Reference Include="UnityEditor.UI">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\UnityEditor.UI.dll</HintPath>
     </Reference>
+    <Reference Include="Unity.AI.Navigation">
+      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.AI.Navigation.dll</HintPath>
+    </Reference>
     <Reference Include="Unity.Rider.Editor">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
     </Reference>
@@ -823,6 +837,9 @@
     </Reference>
     <Reference Include="Unity.Multiplayer.Center.Common">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.Multiplayer.Center.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Updater">
+      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
     </Reference>
     <Reference Include="Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.dll</HintPath>
@@ -842,17 +859,20 @@
     <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.Timeline">
-      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+    <Reference Include="Unity.TestTools.CodeCoverage.Editor.OpenCover.Model">
+      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll</HintPath>
     </Reference>
     <Reference Include="Unity.VisualScripting.State.Editor">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
     </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+    </Reference>
     <Reference Include="UnityEngine.UI">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.TestTools.CodeCoverage.Editor.OpenCover.Model">
-      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll</HintPath>
+    <Reference Include="Unity.AI.Navigation.Editor">
+      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.AI.Navigation.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.TestTools.CodeCoverage.Editor">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.TestTools.CodeCoverage.Editor.dll</HintPath>
@@ -868,6 +888,9 @@
     </Reference>
     <Reference Include="Unity.Performance.Profile-Analyzer.Editor">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.Performance.Profile-Analyzer.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
+      <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
     </Reference>
     <Reference Include="Unity.TextMeshPro.Editor">
       <HintPath>C:\Users\2ksam\OneDrive\Desktop\SE2250Lab4\ZenithGame\Library\ScriptAssemblies\Unity.TextMeshPro.Editor.dll</HintPath>
