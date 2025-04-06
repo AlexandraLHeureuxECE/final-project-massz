@@ -5,7 +5,11 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ghost
+<<<<<<< HEAD
   - Enemy
+=======
+  - JumpTrigger
+>>>>>>> origin/MobAttacks
   layers:
   - Default
   - TransparentFX

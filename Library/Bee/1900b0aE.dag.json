@@ -446,8 +446,13 @@
       "DisplayName": "Writing UnityEngine.TestRunner.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
       "PayloadOffset": 107,
+<<<<<<< HEAD
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -462,7 +467,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.rsp",
       "DisplayName": "Writing UnityEngine.TestRunner.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 232,
+=======
+      "PayloadOffset": 244,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 51828,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -479,9 +488,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.rsp2",
       "DisplayName": "Writing UnityEngine.TestRunner.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 52154,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 52166,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -4074,7 +4089,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.dll.mvfrm.rsp",
       "DisplayName": "Writing UnityEngine.TestRunner.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 52302,
+=======
+      "PayloadOffset": 52326,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10054,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -4464,9 +4483,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.UnityAdditionalFile.txt",
       "DisplayName": "Writing UnityEngine.UI.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 62461,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 62485,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -4481,7 +4506,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.rsp",
       "DisplayName": "Writing UnityEngine.UI.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 62578,
+=======
+      "PayloadOffset": 62614,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 44354,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -4498,9 +4527,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.rsp2",
       "DisplayName": "Writing UnityEngine.UI.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 107018,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 107054,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -5407,7 +5442,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll.mvfrm.rsp",
       "DisplayName": "Writing UnityEngine.UI.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 107158,
+=======
+      "PayloadOffset": 107206,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10766,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -5821,9 +5860,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.UnityAdditionalFile.txt",
       "DisplayName": "Writing UnityEditor.TestRunner.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 118037,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 118085,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -5838,7 +5883,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.rsp",
       "DisplayName": "Writing UnityEditor.TestRunner.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 118162,
+=======
+      "PayloadOffset": 118222,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 65014,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -5855,9 +5904,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.rsp2",
       "DisplayName": "Writing UnityEditor.TestRunner.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 183270,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 183330,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -6952,7 +7007,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.dll.mvfrm.rsp",
       "DisplayName": "Writing UnityEditor.TestRunner.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 183418,
+=======
+      "PayloadOffset": 183490,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10473,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -7357,9 +7416,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.UnityAdditionalFile.txt",
       "DisplayName": "Writing UnityEditor.UI.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 193996,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 194068,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -7374,7 +7439,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.rsp",
       "DisplayName": "Writing UnityEditor.UI.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 194113,
+=======
+      "PayloadOffset": 194197,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 41114,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -7391,9 +7460,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.rsp2",
       "DisplayName": "Writing UnityEditor.UI.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 235313,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 235397,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -8101,7 +8176,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll.mvfrm.rsp",
       "DisplayName": "Writing UnityEditor.UI.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 235453,
+=======
+      "PayloadOffset": 235549,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11171,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -8530,9 +8609,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.EditorCoroutines.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.EditorCoroutines.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 246744,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 246840,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -8547,7 +8632,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.EditorCoroutines.Editor.rsp",
       "DisplayName": "Writing Unity.EditorCoroutines.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 246876,
+=======
+      "PayloadOffset": 246984,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 38046,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -8564,9 +8653,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.EditorCoroutines.Editor.rsp2",
       "DisplayName": "Writing Unity.EditorCoroutines.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 285023,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 285131,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -9184,7 +9279,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.EditorCoroutines.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.EditorCoroutines.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 285178,
+=======
+      "PayloadOffset": 285298,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11247,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -9616,9 +9715,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.InputSystem.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 296533,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 296653,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -9633,7 +9738,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.rsp",
       "DisplayName": "Writing Unity.InputSystem.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 296653,
+=======
+      "PayloadOffset": 296785,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 79578,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -9650,9 +9759,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.rsp2",
       "DisplayName": "Writing Unity.InputSystem.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 376320,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 376452,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -11015,7 +11130,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.InputSystem.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 376463,
+=======
+      "PayloadOffset": 376607,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10918,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -11435,9 +11554,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Multiplayer.Center.Common.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 387503,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 387647,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -11452,7 +11577,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.rsp",
       "DisplayName": "Writing Unity.Multiplayer.Center.Common.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 387637,
+=======
+      "PayloadOffset": 387793,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 36848,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -11469,9 +11598,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.rsp2",
       "DisplayName": "Writing Unity.Multiplayer.Center.Common.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 424588,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 424744,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -12050,7 +12185,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Multiplayer.Center.Common.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 424745,
+=======
+      "PayloadOffset": 424913,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10918,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -12470,9 +12609,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Performance.Profile-Analyzer.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 435795,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 435963,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -12487,7 +12632,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.rsp",
       "DisplayName": "Writing Unity.Performance.Profile-Analyzer.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 435939,
+=======
+      "PayloadOffset": 436119,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 40993,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -12504,9 +12653,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.rsp2",
       "DisplayName": "Writing Unity.Performance.Profile-Analyzer.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 477045,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 477225,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -13157,7 +13312,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Performance.Profile-Analyzer.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 477212,
+=======
+      "PayloadOffset": 477404,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11247,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -13589,9 +13748,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.PlasticSCM.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 488573,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 488765,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -13606,7 +13771,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.rsp",
       "DisplayName": "Writing Unity.PlasticSCM.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 488699,
+=======
+      "PayloadOffset": 488903,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 71193,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -13623,9 +13792,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.rsp2",
       "DisplayName": "Writing Unity.PlasticSCM.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 559987,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 560191,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -14870,7 +15045,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.PlasticSCM.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 560136,
+=======
+      "PayloadOffset": 560352,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10796,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -15287,9 +15466,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Rider.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 571041,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 571257,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -15304,7 +15489,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.rsp",
       "DisplayName": "Writing Unity.Rider.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 571162,
+=======
+      "PayloadOffset": 571390,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 40509,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -15321,9 +15510,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.rsp2",
       "DisplayName": "Writing Unity.Rider.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 611761,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 611989,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -15970,7 +16165,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Rider.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 611905,
+=======
+      "PayloadOffset": 612145,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10709,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -16384,9 +16583,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Settings.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Settings.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 622726,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 622966,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -16401,7 +16606,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Settings.Editor.rsp",
       "DisplayName": "Writing Unity.Settings.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 622850,
+=======
+      "PayloadOffset": 623102,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 38816,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -16418,9 +16627,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Settings.Editor.rsp2",
       "DisplayName": "Writing Unity.Settings.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 661759,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 662011,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -17031,7 +17246,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Settings.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Settings.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 661906,
+=======
+      "PayloadOffset": 662170,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11247,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -17463,9 +17682,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 673295,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 673559,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -17480,7 +17705,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.rsp",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 673449,
+=======
+      "PayloadOffset": 673725,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 39589,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -17497,9 +17726,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.rsp2",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 713161,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 713437,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -18114,7 +18349,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 713338,
+=======
+      "PayloadOffset": 713626,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11247,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -18546,9 +18785,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 724737,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 725025,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -18563,7 +18808,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.rsp",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 724901,
+=======
+      "PayloadOffset": 725201,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 38296,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -18580,9 +18829,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.rsp2",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 763330,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 763630,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -19175,7 +19430,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 763517,
+=======
+      "PayloadOffset": 763829,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11247,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -19607,9 +19866,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.TextMeshPro.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 774872,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 775184,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -19624,7 +19889,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.rsp",
       "DisplayName": "Writing Unity.TextMeshPro.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 774992,
+=======
+      "PayloadOffset": 775316,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 41422,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -19641,9 +19910,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.rsp2",
       "DisplayName": "Writing Unity.TextMeshPro.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 816503,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 816827,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -20332,7 +20607,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.TextMeshPro.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 816646,
+=======
+      "PayloadOffset": 816982,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10918,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -20752,9 +21031,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Timeline.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 827669,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 828005,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -20769,7 +21054,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.rsp",
       "DisplayName": "Writing Unity.Timeline.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 827786,
+=======
+      "PayloadOffset": 828134,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 43003,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -20786,9 +21075,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.rsp2",
       "DisplayName": "Writing Unity.Timeline.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 870875,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 871223,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -21501,7 +21796,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Timeline.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 871015,
+=======
+      "PayloadOffset": 871375,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10918,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -21921,9 +22220,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualStudio.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 882049,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 882409,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -21938,7 +22243,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.rsp",
       "DisplayName": "Writing Unity.VisualStudio.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 882177,
+=======
+      "PayloadOffset": 882549,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 40822,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -21955,9 +22264,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.rsp2",
       "DisplayName": "Writing Unity.VisualStudio.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 923096,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 923468,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -22614,7 +22929,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualStudio.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 923247,
+=======
+      "PayloadOffset": 923631,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10709,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -23028,9 +23347,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.CollabProxy.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 934071,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 934455,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -23045,7 +23370,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.rsp",
       "DisplayName": "Writing Unity.CollabProxy.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 934198,
+=======
+      "PayloadOffset": 934594,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 37811,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -23062,9 +23391,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.rsp2",
       "DisplayName": "Writing Unity.CollabProxy.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 972105,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 972501,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -23679,7 +24014,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.CollabProxy.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 972255,
+=======
+      "PayloadOffset": 972663,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11332,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -24114,9 +24453,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.InputSystem.DocCodeSamples.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 983710,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 984118,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -24131,7 +24476,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.rsp",
       "DisplayName": "Writing Unity.InputSystem.DocCodeSamples.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 983845,
+=======
+      "PayloadOffset": 984265,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 36842,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -24148,9 +24497,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.rsp2",
       "DisplayName": "Writing Unity.InputSystem.DocCodeSamples.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1020791,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1021211,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -24749,7 +25104,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.InputSystem.DocCodeSamples.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1020949,
+=======
+      "PayloadOffset": 1021381,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10788,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -25166,9 +25525,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.InputSystem.ForUI.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1031851,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1032283,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -25183,7 +25548,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.rsp",
       "DisplayName": "Writing Unity.InputSystem.ForUI.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1031977,
+=======
+      "PayloadOffset": 1032421,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 36664,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -25200,9 +25569,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.rsp2",
       "DisplayName": "Writing Unity.InputSystem.ForUI.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1068736,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1069180,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -25778,7 +26153,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.InputSystem.ForUI.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1068885,
+=======
+      "PayloadOffset": 1069341,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10997,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -26201,9 +26580,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.InputSystem.TestFramework.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1080004,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1080460,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -26218,7 +26603,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.rsp",
       "DisplayName": "Writing Unity.InputSystem.TestFramework.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1080138,
+=======
+      "PayloadOffset": 1080606,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 35736,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -26235,9 +26624,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.rsp2",
       "DisplayName": "Writing Unity.InputSystem.TestFramework.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1115977,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1116445,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -26803,7 +27198,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.InputSystem.TestFramework.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1116134,
+=======
+      "PayloadOffset": 1116614,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10453,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -27208,9 +27607,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Multiplayer.Center.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1126709,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1127189,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -27225,7 +27630,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.rsp",
       "DisplayName": "Writing Unity.Multiplayer.Center.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1126843,
+=======
+      "PayloadOffset": 1127335,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 42311,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -27242,9 +27651,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.rsp2",
       "DisplayName": "Writing Unity.Multiplayer.Center.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1169257,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1169749,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -27937,7 +28352,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Multiplayer.Center.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1169414,
+=======
+      "PayloadOffset": 1169918,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11340,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -28372,9 +28791,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1180880,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1181384,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -28389,7 +28814,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.rsp",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1181018,
+=======
+      "PayloadOffset": 1181534,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 42287,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -28406,9 +28835,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.rsp2",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1223412,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1223928,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -29157,7 +29592,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TestTools.CodeCoverage.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.TestTools.CodeCoverage.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1223573,
+=======
+      "PayloadOffset": 1224101,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11028,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -29580,9 +30019,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.TextMeshPro.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1234716,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1235244,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -29597,7 +30042,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.rsp",
       "DisplayName": "Writing Unity.TextMeshPro.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1234843,
+=======
+      "PayloadOffset": 1235383,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 42879,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -29614,9 +30063,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.rsp2",
       "DisplayName": "Writing Unity.TextMeshPro.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1277818,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1278358,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -30339,7 +30794,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.TextMeshPro.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1277968,
+=======
+      "PayloadOffset": 1278520,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11326,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -30774,9 +31233,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.Timeline.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1289406,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1289958,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -30791,7 +31256,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.rsp",
       "DisplayName": "Writing Unity.Timeline.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1289530,
+=======
+      "PayloadOffset": 1290094,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 63651,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -30808,9 +31277,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.rsp2",
       "DisplayName": "Writing Unity.Timeline.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1353274,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1353838,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -31967,7 +32442,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.Timeline.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1353421,
+=======
+      "PayloadOffset": 1353997,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11323,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -32402,9 +32881,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.Core.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1364861,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1365437,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -32419,7 +32904,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Core.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1364990,
+=======
+      "PayloadOffset": 1365578,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 93143,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -32436,9 +32925,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.Core.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1458231,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1458819,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -33866,7 +34361,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Core.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1458383,
+=======
+      "PayloadOffset": 1458983,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 10997,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -34289,9 +34788,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.Core.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1469504,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1470104,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -34306,7 +34811,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Core.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1469640,
+=======
+      "PayloadOffset": 1470252,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 97505,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -34323,9 +34832,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.Core.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1567250,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1567862,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -35878,7 +36393,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Core.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1567409,
+=======
+      "PayloadOffset": 1568033,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11335,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -36313,9 +36832,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.Flow.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1578861,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1579485,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -36330,7 +36855,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Flow.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1578990,
+=======
+      "PayloadOffset": 1579626,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 88308,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -36347,9 +36876,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.Flow.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1667396,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1668032,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -37726,7 +38261,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Flow.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1667548,
+=======
+      "PayloadOffset": 1668196,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11085,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -38152,9 +38691,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.Flow.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1678757,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1679405,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -38169,7 +38714,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Flow.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1678893,
+=======
+      "PayloadOffset": 1679553,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 59409,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -38186,9 +38735,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.Flow.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1738407,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1739067,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -39173,7 +39728,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Flow.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1738566,
+=======
+      "PayloadOffset": 1739238,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11597,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -39617,9 +40176,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.State.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1750281,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1750953,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -39634,7 +40199,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.rsp",
       "DisplayName": "Writing Unity.VisualScripting.State.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1750411,
+=======
+      "PayloadOffset": 1751095,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 39886,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -39651,9 +40220,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.State.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1790396,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1791080,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -40288,7 +40863,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.State.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1790549,
+=======
+      "PayloadOffset": 1791245,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11094,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -40714,9 +41293,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.SettingsProvider.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1801779,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1802475,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -40731,7 +41316,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.rsp",
       "DisplayName": "Writing Unity.VisualScripting.SettingsProvider.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1801927,
+=======
+      "PayloadOffset": 1802635,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 39348,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -40748,9 +41337,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.SettingsProvider.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1841392,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1842100,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -41420,7 +42015,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.SettingsProvider.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1841563,
+=======
+      "PayloadOffset": 1842283,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11702,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -41867,9 +42466,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.State.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1853390,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1854110,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -41884,7 +42489,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.rsp",
       "DisplayName": "Writing Unity.VisualScripting.State.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1853527,
+=======
+      "PayloadOffset": 1854259,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 46523,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -41901,9 +42510,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.State.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1900156,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1900888,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -42639,7 +43254,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.State.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1900316,
+=======
+      "PayloadOffset": 1901060,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11702,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -43086,9 +43705,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Unity.VisualScripting.Shared.Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1912144,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1912888,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -43103,7 +43728,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Shared.Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1912282,
+=======
+      "PayloadOffset": 1913038,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 38266,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -43120,9 +43749,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.rsp2",
       "DisplayName": "Writing Unity.VisualScripting.Shared.Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1950655,
       "PayloadLength": 45,
       "PayloadDebugContentSnippet": "/pathmap:\"C:\\Documents\\final-p",
+=======
+      "PayloadOffset": 1951411,
+      "PayloadLength": 57,
+      "PayloadDebugContentSnippet": "/pathmap:\"C:\\Users\\Mohammad Ak",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -43752,7 +44387,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Unity.VisualScripting.Shared.Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1950816,
+=======
+      "PayloadOffset": 1951584,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 11798,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -44202,9 +44841,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt",
       "DisplayName": "Writing Assembly-CSharp.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1962720,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 1963488,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -44219,8 +44864,13 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp",
       "DisplayName": "Writing Assembly-CSharp.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 1962838,
       "PayloadLength": 37364,
+=======
+      "PayloadOffset": 1963618,
+      "PayloadLength": 37502,
+>>>>>>> origin/MobAttacks
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
       "InputFlags": [],
@@ -44236,7 +44886,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2",
       "DisplayName": "Writing Assembly-CSharp.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 2000289,
+=======
+      "PayloadOffset": 2001207,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 0,
       "PayloadDebugContentSnippet": "",
       "Inputs": [],
@@ -44523,6 +45177,13 @@
         "Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.ref.dll",
         "Assets/CameraBehaviour.cs",
         "Assets/CharacterBehaviour.cs",
+        "Assets/EnemyBehavior.cs",
+        "Assets/EZ Hover Studios/EZ Hover/Scripts/BasicController.cs",
+        "Assets/EZ Hover Studios/EZ Hover/Scripts/HoverGrid.cs",
+        "Assets/EZ Hover Studios/EZ Hover/Scripts/HoverLook.cs",
+        "Assets/EZ Hover Studios/EZ Hover/Scripts/HoverMovement.cs",
+        "Assets/EZ Hover Studios/EZ Hover/Scripts/HoverPoint.cs",
+        "Assets/JumpTrigger.cs",
         "Assets/Mini Simple Characters Skeleton Demo/Readme/Scripts/Readme.cs",
         "Assets/Scripts/CoinTEST.cs",
         "Assets/Scripts/CoinUI.cs",
@@ -44815,6 +45476,10 @@
         0,
         0,
         0,
+<<<<<<< HEAD
+=======
+        0,
+>>>>>>> origin/MobAttacks
         8
       ],
       "Outputs": [
@@ -45151,7 +45816,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp",
       "DisplayName": "Writing Assembly-CSharp.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 2000385,
+=======
+      "PayloadOffset": 2001303,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 12508,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -45622,9 +46291,15 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.UnityAdditionalFile.txt",
       "DisplayName": "Writing Assembly-CSharp-Editor.UnityAdditionalFile.txt",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 2013006,
       "PayloadLength": 32,
       "PayloadDebugContentSnippet": "C:\\Documents\\final-project-mas",
+=======
+      "PayloadOffset": 2013924,
+      "PayloadLength": 44,
+      "PayloadDebugContentSnippet": "C:\\Users\\Mohammad Akram\\Downlo",
+>>>>>>> origin/MobAttacks
       "Inputs": [],
       "InputFlags": [],
       "Outputs": [
@@ -45639,7 +46314,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp",
       "DisplayName": "Writing Assembly-CSharp-Editor.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 2013131,
+=======
+      "PayloadOffset": 2014061,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 39678,
       "PayloadDebugContentSnippet": "-target:library\n-out:\"Library/",
       "Inputs": [],
@@ -45656,7 +46335,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp2",
       "DisplayName": "Writing Assembly-CSharp-Editor.rsp2",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 2052903,
+=======
+      "PayloadOffset": 2053833,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 0,
       "PayloadDebugContentSnippet": "",
       "Inputs": [],
@@ -46319,7 +47002,11 @@
       "Annotation": "WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm.rsp",
       "DisplayName": "Writing Assembly-CSharp-Editor.dll.mvfrm.rsp",
       "ActionType": "WriteFile",
+<<<<<<< HEAD
       "PayloadOffset": 2053006,
+=======
+      "PayloadOffset": 2053936,
+>>>>>>> origin/MobAttacks
       "PayloadLength": 13455,
       "PayloadDebugContentSnippet": "Library\\Bee\\artifacts\\mvdfrm\\U",
       "Inputs": [],
@@ -48250,7 +48937,11 @@
     {
       "Annotation": "BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json",
       "DisplayName": "Extracting script serialization layouts",
+<<<<<<< HEAD
       "Action": "\"C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data\\Tools\\netcorerun\\netcorerun.exe\" \"C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Assembly-CSharp.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.InputSystem.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.InputSystem.ForUI.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.InputSystem.TestFramework.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.Multiplayer.Center.Common.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.TextMeshPro.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.Timeline.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.VisualScripting.Core.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.VisualScripting.Flow.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\Unity.VisualScripting.State.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\UnityEngine.TestRunner.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\\UnityEngine.UI.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\PackageCache\\com.unity.ext.nunit@60ef35ffd3cd\\net40\\unity-custom\\nunit.framework.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\PackageCache\\com.unity.testtools.codecoverage@205a02cbcb39\\lib\\ReportGenerator\\ReportGeneratorMerged.dll\" -a=\"C:\\Documents\\final-project-massz\\Library\\PackageCache\\com.unity.visualscripting@1b53f46e931b\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\\Unity.VisualScripting.Antlr3.Runtime.dll\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\Managed\\UnityEngine\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netfx\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netstandard\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\EditorExtensions\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\Extensions\\2.0.0\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\ref\\2.1.0\" -s=\"C:\\Documents\\final-project-massz\\Library\\ScriptAssemblies\" -s=\"C:\\Documents\\final-project-massz\\Library\\PackageCache\\com.unity.ext.nunit@60ef35ffd3cd\\net40\\unity-custom\" -s=\"C:\\Documents\\final-project-massz\\Library\\PackageCache\\com.unity.testtools.codecoverage@205a02cbcb39\\lib\\ReportGenerator\" -s=\"C:\\Documents\\final-project-massz\\Library\\PackageCache\\com.unity.visualscripting@1b53f46e931b\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\" -o=\"Library/BuildPlayerData/Editor\" -rn=\"\" -tn=\"TypeDb-All.json\"",
+=======
+      "Action": "\"C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data\\Tools\\netcorerun\\netcorerun.exe\" \"C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Assembly-CSharp.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.InputSystem.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.InputSystem.ForUI.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.InputSystem.TestFramework.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.Multiplayer.Center.Common.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.TextMeshPro.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.Timeline.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.VisualScripting.Core.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.VisualScripting.Flow.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\Unity.VisualScripting.State.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\UnityEngine.TestRunner.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\\UnityEngine.UI.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\PackageCache\\com.unity.ext.nunit@60ef35ffd3cd\\net40\\unity-custom\\nunit.framework.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\PackageCache\\com.unity.testtools.codecoverage@205a02cbcb39\\lib\\ReportGenerator\\ReportGeneratorMerged.dll\" -a=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\PackageCache\\com.unity.visualscripting@1b53f46e931b\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\\Unity.VisualScripting.Antlr3.Runtime.dll\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\Managed\\UnityEngine\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netfx\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\compat\\2.1.0\\shims\\netstandard\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\EditorExtensions\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\Extensions\\2.0.0\" -s=\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.36f1\\Editor\\Data\\NetStandard\\ref\\2.1.0\" -s=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\ScriptAssemblies\" -s=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\PackageCache\\com.unity.ext.nunit@60ef35ffd3cd\\net40\\unity-custom\" -s=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\PackageCache\\com.unity.testtools.codecoverage@205a02cbcb39\\lib\\ReportGenerator\" -s=\"C:\\Users\\Mohammad Akram\\Downloads\\ZenithGame\\Library\\PackageCache\\com.unity.visualscripting@1b53f46e931b\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\" -o=\"Library/BuildPlayerData/Editor\" -rn=\"\" -tn=\"TypeDb-All.json\"",
+>>>>>>> origin/MobAttacks
       "Inputs": [
         "C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Tools/netcorerun/netcorerun.exe",
         "C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Tools/BuildPlayerDataGenerator/BuildPlayerDataGenerator.exe",
@@ -48587,6 +49278,10 @@
   "SharedResources": [],
   "Scanners": [],
   "Identifier": "Library/Bee/1900b0aE.dag.json",
+<<<<<<< HEAD
   "PayloadsFile": "C:/Documents/final-project-massz/Library/Bee/1900b0aE.dag.payloads",
+=======
+  "PayloadsFile": "C:/Users/Mohammad Akram/Downloads/ZenithGame/Library/Bee/1900b0aE.dag.payloads",
+>>>>>>> origin/MobAttacks
   "RelativePathToRoot": "../.."
 }
