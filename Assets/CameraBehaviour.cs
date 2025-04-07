@@ -9,15 +9,19 @@ public class CameraFollow : MonoBehaviour
     void LateUpdate()
     {
         if (player == null)
-            return; // Avoid errors if player is not assigned
+            return;
 
-        // Desired camera position
-        Vector3 desiredPosition = player.position + offset;
+        // Rotate the offset based on the player's current rotation
+        Vector3 rotatedOffset = player.rotation * offset;
 
-        // Smoothly move the camera to the desired position
+        // Calculate the new camera position
+        Vector3 desiredPosition = player.position + rotatedOffset;
+
+        // Smoothly move the camera
         transform.position = Vector3.Lerp(transform.position, desiredPosition, smoothSpeed * Time.deltaTime);
 
-        // Keep the camera looking at the player
-        transform.LookAt(player);
+        // Make the camera look at the player
+        transform.LookAt(player.position + Vector3.up * 1.5f); // Look slightly above center (optional)
     }
+
 }

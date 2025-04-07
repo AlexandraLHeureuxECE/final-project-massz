@@ -6,6 +6,9 @@ TagManager:
   tags:
   - Ghost
   - Sword
+  - Checkpoint
+  - Water
+  - Boss
   layers:
   - Default
   - TransparentFX
