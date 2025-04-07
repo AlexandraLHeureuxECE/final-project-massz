@@ -1,0 +1,11 @@
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+ProjectSettings/EditorBuildSettings.asset
+Library/PackageCache/
+Library/ArtifactDB
