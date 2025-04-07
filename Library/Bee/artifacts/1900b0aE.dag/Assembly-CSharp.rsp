@@ -409,6 +409,9 @@
 "Assets/EZ Hover Studios/EZ Hover/Scripts/HoverPoint.cs"
 "Assets/JumpTrigger.cs"
 "Assets/Mini Simple Characters Skeleton Demo/Readme/Scripts/Readme.cs"
+"Assets/PlayerIceControl.cs"
+"Assets/SnowmanClearButton.cs"
+"Assets/TeleportToWinter.cs"
 -langversion:9.0
 /deterministic
 /optimize+

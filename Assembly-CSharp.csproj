@@ -48,15 +48,19 @@
   <ItemGroup>
     <Compile Include="Assets\CameraBehaviour.cs" />
     <Compile Include="Assets\EZ Hover Studios\EZ Hover\Scripts\HoverPoint.cs" />
+    <Compile Include="Assets\PlayerIceControl.cs" />
     <Compile Include="Assets\EZ Hover Studios\EZ Hover\Scripts\BasicController.cs" />
+    <Compile Include="Assets\SnowmanClearButton.cs" />
     <Compile Include="Assets\EZ Hover Studios\EZ Hover\Scripts\HoverLook.cs" />
     <Compile Include="Assets\EZ Hover Studios\EZ Hover\Scripts\HoverGrid.cs" />
     <Compile Include="Assets\JumpTrigger.cs" />
     <Compile Include="Assets\EZ Hover Studios\EZ Hover\Scripts\HoverMovement.cs" />
     <Compile Include="Assets\CharacterBehaviour.cs" />
+    <Compile Include="Assets\TeleportToWinter.cs" />
     <Compile Include="Assets\EnemyBehavior.cs" />
     <Compile Include="Assets\Mini Simple Characters Skeleton Demo\Readme\Scripts\Readme.cs" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
+    <None Include="Assets\Lowpoly Forest Pack Winter\Lowpoly Forest Pack READ ME - Copy.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets\EZ Hover Studios\EZ Hover\Demo\Textures\README.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader" />
@@ -88,6 +92,7 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
+    <None Include="Assets\Snow_Man\Documentation\Documentation(Snow_Man3D).txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne.json" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />

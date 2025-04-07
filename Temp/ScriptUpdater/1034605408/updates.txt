@@ -1,1 +1,1 @@
-Temp/ScriptUpdater/1034605408\942950934_JumpTrigger.cs => Assets/JumpTrigger.cs
+Temp/ScriptUpdater/1034605408\1226480819_TeleportToWinter.cs => Assets/TeleportToWinter.cs
