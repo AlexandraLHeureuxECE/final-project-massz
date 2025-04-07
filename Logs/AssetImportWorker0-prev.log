@@ -15,7 +15,7 @@ C:/Documents/final-project-massz
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-58470
+50387
 -job-worker-count
 7
 -background-job-worker-count
@@ -59,12 +59,12 @@ C:/Documents/final-project-massz
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [16048]  Target information:
+Player connection [23516]  Target information:
 
-Player connection [16048]  * "[IP] 192.168.2.171 [Port] 0 [Flags] 2 [Guid] 708540252 [EditorId] 708540252 [Version] 1048832 [Id] WindowsEditor(7,Abdullah-Imran) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [23516]  * "[IP] 192.168.2.250 [Port] 0 [Flags] 2 [Guid] 1262825843 [EditorId] 1262825843 [Version] 1048832 [Id] WindowsEditor(7,Abdullah-Imran) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [16048] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [16048] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [23516] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23516] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -76,7 +76,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 1.34 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 261.94 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.36f1 (9fe3b5f71dbb)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Resources/UnitySubsystems
@@ -92,43 +92,43 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56228
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56236
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.36f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002721 seconds.
-- Loaded All Assemblies, in  0.423 seconds
+Registered in 0.002450 seconds.
+- Loaded All Assemblies, in  2.811 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.373 seconds
-Domain Reload Profiling: 794ms
-	BeginReloadAssembly (148ms)
+- Finished resetting the current domain, in  0.834 seconds
+Domain Reload Profiling: 3643ms
+	BeginReloadAssembly (176ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (39ms)
+	RebuildCommonClasses (502ms)
 	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (54ms)
-	LoadAllAssembliesAndSetupDomain (166ms)
-		LoadAssemblies (145ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (2066ms)
+		LoadAssemblies (174ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (163ms)
-			TypeCache.Refresh (161ms)
-				TypeCache.ScanAssembly (147ms)
+		AnalyzeDomain (2063ms)
+			TypeCache.Refresh (2060ms)
+				TypeCache.ScanAssembly (1372ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (374ms)
+	FinalizeReload (834ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (330ms)
+		SetupLoadedEditorAssemblies (749ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (32ms)
-			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (62ms)
-			ProcessInitializeOnLoadAttributes (174ms)
-			ProcessInitializeOnLoadMethodAttributes (56ms)
+			InitializePlatformSupportModulesInManaged (63ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (125ms)
+			ProcessInitializeOnLoadAttributes (405ms)
+			ProcessInitializeOnLoadMethodAttributes (144ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -137,468 +137,1702 @@ Domain Reload Profiling: 794ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.729 seconds
-Refreshing native plugins compatible for Editor in 0.89 ms, found 3 plugins.
+- Loaded All Assemblies, in  4.071 seconds
+Refreshing native plugins compatible for Editor in 2.44 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.632 seconds
-Domain Reload Profiling: 1358ms
-	BeginReloadAssembly (191ms)
+- Finished resetting the current domain, in  1.311 seconds
+Domain Reload Profiling: 5376ms
+	BeginReloadAssembly (417ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (6ms)
+		DisableScriptedObjects (23ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (31ms)
-	RebuildCommonClasses (40ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (41ms)
-	LoadAllAssembliesAndSetupDomain (442ms)
-		LoadAssemblies (352ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (75ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (3470ms)
+		LoadAssemblies (3166ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (203ms)
-			TypeCache.Refresh (164ms)
-				TypeCache.ScanAssembly (150ms)
-			BuildScriptInfoCaches (29ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (632ms)
+		AnalyzeDomain (513ms)
+			TypeCache.Refresh (435ms)
+				TypeCache.ScanAssembly (312ms)
+			BuildScriptInfoCaches (61ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1312ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (511ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (83ms)
-			ProcessInitializeOnLoadAttributes (389ms)
-			ProcessInitializeOnLoadMethodAttributes (28ms)
-			AfterProcessingInitializeOnLoad (3ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 1.12 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3698 unused Assets / (1.5 MB). Loaded Objects now: 4220.
-Memory consumption went from 114.7 MB to 113.2 MB.
-Total: 7.928900 ms (FindLiveObjects: 0.397000 ms CreateObjectMapping: 0.431400 ms MarkObjects: 5.318100 ms  DeleteObjects: 1.780500 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 28196.964569 seconds.
-  path: Assets/InputSystem_Actions.inputactions
-  artifactKey: Guid(289c1b55c9541489481df5cc06664110) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/InputSystem_Actions.inputactions using Guid(289c1b55c9541489481df5cc06664110) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4960200e41d6987b56b3a9f727feaef9') in 0.0335735 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 6.575803 seconds.
-  path: Assets/Mini Simple Characters Skeleton Demo/Readme.asset
-  artifactKey: Guid(447108942fa59f243b3e1f146cab91c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Mini Simple Characters Skeleton Demo/Readme.asset using Guid(447108942fa59f243b3e1f146cab91c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '154ea3bf73abb5b3419a39d3adcad4ba') in 0.0058358 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.607 seconds
-Refreshing native plugins compatible for Editor in 0.82 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.972 seconds
-Domain Reload Profiling: 1580ms
-	BeginReloadAssembly (201ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (6ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (44ms)
-	RebuildCommonClasses (36ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (334ms)
-		LoadAssemblies (299ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (139ms)
-			TypeCache.Refresh (7ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (125ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (973ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (823ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (7ms)
-			BeforeProcessingInitializeOnLoad (165ms)
-			ProcessInitializeOnLoadAttributes (589ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (8ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (12ms)
-Refreshing native plugins compatible for Editor in 1.48 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3696 unused Assets / (1.1 MB). Loaded Objects now: 4224.
-Memory consumption went from 109.4 MB to 108.3 MB.
-Total: 11.721300 ms (FindLiveObjects: 0.581500 ms CreateObjectMapping: 0.689700 ms MarkObjects: 7.622000 ms  DeleteObjects: 2.825000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.763 seconds
-Refreshing native plugins compatible for Editor in 1.19 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.349 seconds
-Domain Reload Profiling: 2113ms
-	BeginReloadAssembly (245ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (53ms)
-	RebuildCommonClasses (46ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (32ms)
-	LoadAllAssembliesAndSetupDomain (426ms)
-		LoadAssemblies (383ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (180ms)
-			TypeCache.Refresh (8ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (161ms)
-			ResolveRequiredComponents (6ms)
-	FinalizeReload (1350ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1111ms)
+		SetupLoadedEditorAssemblies (1077ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (7ms)
-			BeforeProcessingInitializeOnLoad (146ms)
-			ProcessInitializeOnLoadAttributes (867ms)
-			ProcessInitializeOnLoadMethodAttributes (78ms)
-			AfterProcessingInitializeOnLoad (8ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (200ms)
+			ProcessInitializeOnLoadAttributes (804ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (9ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (16ms)
-Refreshing native plugins compatible for Editor in 3.51 ms, found 3 plugins.
+		AwakeInstancesAfterBackupRestoration (14ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 2.93 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3696 unused Assets / (0.8 MB). Loaded Objects now: 4224.
-Memory consumption went from 109.3 MB to 108.4 MB.
-Total: 11.859400 ms (FindLiveObjects: 0.627900 ms CreateObjectMapping: 0.496500 ms MarkObjects: 9.240900 ms  DeleteObjects: 1.491700 ms)
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3702 unused Assets / (1.3 MB). Loaded Objects now: 4224.
+Memory consumption went from 114.7 MB to 113.3 MB.
+Total: 11.024400 ms (FindLiveObjects: 0.850000 ms CreateObjectMapping: 0.646800 ms MarkObjects: 7.392600 ms  DeleteObjects: 2.133500 ms)
 
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.812 seconds
-Refreshing native plugins compatible for Editor in 1.50 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.302 seconds
-Domain Reload Profiling: 2113ms
-	BeginReloadAssembly (257ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (9ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (61ms)
-	RebuildCommonClasses (48ms)
-	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (31ms)
-	LoadAllAssembliesAndSetupDomain (459ms)
-		LoadAssemblies (412ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (185ms)
-			TypeCache.Refresh (8ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (162ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (1303ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1043ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (6ms)
-			SetLoadedEditorAssemblies (8ms)
-			BeforeProcessingInitializeOnLoad (161ms)
-			ProcessInitializeOnLoadAttributes (802ms)
-			ProcessInitializeOnLoadMethodAttributes (61ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (21ms)
-Refreshing native plugins compatible for Editor in 3.94 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3696 unused Assets / (0.9 MB). Loaded Objects now: 4224.
-Memory consumption went from 109.3 MB to 108.4 MB.
-Total: 12.308900 ms (FindLiveObjects: 0.475400 ms CreateObjectMapping: 0.400100 ms MarkObjects: 9.879900 ms  DeleteObjects: 1.551400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.792 seconds
-Refreshing native plugins compatible for Editor in 1.08 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.447 seconds
-Domain Reload Profiling: 2242ms
-	BeginReloadAssembly (248ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (9ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (57ms)
-	RebuildCommonClasses (44ms)
-	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (35ms)
-	LoadAllAssembliesAndSetupDomain (450ms)
-		LoadAssemblies (398ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (184ms)
-			TypeCache.Refresh (8ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (154ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (1449ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1168ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (6ms)
-			SetLoadedEditorAssemblies (8ms)
-			BeforeProcessingInitializeOnLoad (155ms)
-			ProcessInitializeOnLoadAttributes (886ms)
-			ProcessInitializeOnLoadMethodAttributes (96ms)
-			AfterProcessingInitializeOnLoad (17ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (28ms)
-Refreshing native plugins compatible for Editor in 3.36 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3696 unused Assets / (1.2 MB). Loaded Objects now: 4224.
-Memory consumption went from 109.3 MB to 108.0 MB.
-Total: 17.227300 ms (FindLiveObjects: 0.685900 ms CreateObjectMapping: 1.115600 ms MarkObjects: 12.065500 ms  DeleteObjects: 3.356400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time since last request: 2103.942297 seconds.
-  path: Assets/GeeZyyGames/Winter/Scene/Winter
-  artifactKey: Guid(903c32040b76c4c399613396b4449252) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Winter/Scene/Winter using Guid(903c32040b76c4c399613396b4449252) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9bdee6930d80136db7fa05b38671fa70') in 0.0153023 seconds
+  Time since last request: 61488.214802 seconds.
+  path: Assets/Scripts/Enemy.cs
+  artifactKey: Guid(0b00ad8b97bbce640aed0d08ecc70755) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Enemy.cs using Guid(0b00ad8b97bbce640aed0d08ecc70755) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ec11eb00f1cffd0f645ceb99efc2cca4') in 0.179473 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.067288 seconds.
-  path: Assets/GeeZyyGames/Winter/Scene/Winter/LightingData.asset
-  artifactKey: Guid(810f05b3dd48d4d4c89979cb66f7d4c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Winter/Scene/Winter/LightingData.asset using Guid(810f05b3dd48d4d4c89979cb66f7d4c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '127b26b7d66c86502ae28f3e0ce20f67') in 0.0449362 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+  Time since last request: 0.000037 seconds.
+  path: Assets/Little_GhostLP(FREE)/Prefabs/LittleGhost_LP (2).prefab
+  artifactKey: Guid(36621476210b2c649b8aeea96b7c2587) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Little_GhostLP(FREE)/Prefabs/LittleGhost_LP (2).prefab using Guid(36621476210b2c649b8aeea96b7c2587) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6b0e8ecbb9c6d0457c18d8f1e310145') in 0.1173416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 53
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000154 seconds.
-  path: Assets/GeeZyyGames/Winter/Scene/Winter/ReflectionProbe-0.exr
-  artifactKey: Guid(e4fe9b0482a9542da9c8ad6ad1c76caa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Winter/Scene/Winter/ReflectionProbe-0.exr using Guid(e4fe9b0482a9542da9c8ad6ad1c76caa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8a9d65cbf47a7d0bd19a710a79243b8f') in 0.2059111 seconds
+  Time since last request: 0.000037 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Mounting_3.fbx
+  artifactKey: Guid(492031f9cbc117d419c5271ccc50b76a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Mounting_3.fbx using Guid(492031f9cbc117d419c5271ccc50b76a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6fda54356e5dc39311f42b0c340f1095') in 0.1481182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Little_GhostLP(FREE)/Texture/Checker yellow black.png
+  artifactKey: Guid(eb1a62245a4aa754fa1601381f3a17f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Little_GhostLP(FREE)/Texture/Checker yellow black.png using Guid(eb1a62245a4aa754fa1601381f3a17f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c13adbead2c3117552b2f8a3dc25fdad') in 0.1427612 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 32.460061 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/base.prefab
-  artifactKey: Guid(e975b3a68a494394dafe892560fe2991) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/base.prefab using Guid(e975b3a68a494394dafe892560fe2991) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f24b772834a36e28f7c716cb9f1ba1c3') in 0.1960286 seconds
+  Time since last request: 0.000359 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Materials/Stone Material.mat
+  artifactKey: Guid(3255abb3720ad184084ee1d25f6e4a1a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Materials/Stone Material.mat using Guid(3255abb3720ad184084ee1d25f6e4a1a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df1099393ab9812a88ae9b353bf94b40') in 0.0826307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000139 seconds.
+  path: Assets/CharacterAnimator.controller
+  artifactKey: Guid(1289bb2677821b54391175281252fc3a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/CharacterAnimator.controller using Guid(1289bb2677821b54391175281252fc3a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01909d1c3b217ac22726c31cc9fb0508') in 0.153693 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 25
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Stone Wall Models/Full Wall.fbx
+  artifactKey: Guid(6e0aa7ec5f2ea8042b19410620acb4b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Stone Wall Models/Full Wall.fbx using Guid(6e0aa7ec5f2ea8042b19410620acb4b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c3408417ff5890d0b5668b2de526ffde') in 0.0744627 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/log.prefab
-  artifactKey: Guid(e4993e725a59fce4291af23e29d59534) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/log.prefab using Guid(e4993e725a59fce4291af23e29d59534) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e326782cfddf6545d0495e2b61ea3fa') in 0.0435235 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000046 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/grass.prefab
-  artifactKey: Guid(6ed02c86db862b146ac6876bfc7c76d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/grass.prefab using Guid(6ed02c86db862b146ac6876bfc7c76d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '99f039d1c3e8ceb636de1f8deb8576d8') in 0.0449667 seconds
+  Time since last request: 0.000069 seconds.
+  path: Assets/LowPoly Environment Pack/Prefabs/Rock_5.prefab
+  artifactKey: Guid(3a33ce58c20826a4ea7253f84444654b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Prefabs/Rock_5.prefab using Guid(3a33ce58c20826a4ea7253f84444654b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '96e52780f243a370d54f5b561b7f6f5e') in 0.0652968 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/dolphin.prefab
-  artifactKey: Guid(e8625aa66515e8343a7dbf6b1eeb8764) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/dolphin.prefab using Guid(e8625aa66515e8343a7dbf6b1eeb8764) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e38280984fdde326173e12c29e24817b') in 0.0394592 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+  Time since last request: 0.000032 seconds.
+  path: Assets/LowPoly Environment Pack/Demo/Skybox.mat
+  artifactKey: Guid(f14e791cab3ea0c4397ab4827d05bebc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Demo/Skybox.mat using Guid(f14e791cab3ea0c4397ab4827d05bebc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd30e8696bdd777dc74de74788774ebca') in 0.0442041 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/sign board.prefab
-  artifactKey: Guid(31ca478474cfd9445a53f867fc36f81a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/sign board.prefab using Guid(31ca478474cfd9445a53f867fc36f81a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b046c1bae17879fcccf0e6f304a1ac1') in 0.0359523 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/tiles.prefab
-  artifactKey: Guid(4133dff5b89b88947905053968672806) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/tiles.prefab using Guid(4133dff5b89b88947905053968672806) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2cfef36dbc4427d312dcafdb877bef5a') in 0.0309356 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/road cone.prefab
-  artifactKey: Guid(38b42e4fb30d65a4eb3c80e8015302f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/road cone.prefab using Guid(38b42e4fb30d65a4eb3c80e8015302f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8ed30c257c4cbf2068b01bad7a364eae') in 0.0330579 seconds
+  Time since last request: 0.000362 seconds.
+  path: Assets/LowPoly Environment Pack/Prefabs/Environment_1.prefab
+  artifactKey: Guid(93acc49b5a9f4e84b89aa62e0282a2a3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Prefabs/Environment_1.prefab using Guid(93acc49b5a9f4e84b89aa62e0282a2a3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ed80f1a97b5fe033784a879e00b012b') in 0.081218 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+  artifactKey: Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt using Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f759a3080df1f195c5b4570c28223f39') in 0.0406052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000210 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Grass_1.fbx
+  artifactKey: Guid(34dfeb3f659c70946a7698f1846d752b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Grass_1.fbx using Guid(34dfeb3f659c70946a7698f1846d752b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1352482f5442a7ef2f997a45ed44a01a') in 0.0820322 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Stone Wall Models/Broken Wall.fbx
+  artifactKey: Guid(73b1e73e63841d34696c804cb0f7f958) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Stone Wall Models/Broken Wall.fbx using Guid(73b1e73e63841d34696c804cb0f7f958) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dab47faf7223168eccc6aa0b610a013f') in 0.0612923 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000033 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/plant.prefab
-  artifactKey: Guid(c2de10c17cd94f54287a7d311972af20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/plant.prefab using Guid(c2de10c17cd94f54287a7d311972af20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4302951f2812e59de1999bfda9c3e0fe') in 0.0313763 seconds
+  path: Assets/LowPoly Environment Pack/Prefabs/Rock_2.prefab
+  artifactKey: Guid(4983f395b2610de4e9f688a87bbd9af9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Prefabs/Rock_2.prefab using Guid(4983f395b2610de4e9f688a87bbd9af9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6d7674e96d81896155070970dde22848') in 0.0794598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000240 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Terrain Textures/Dirt.png
+  artifactKey: Guid(f6c5b48ade7911647a3d1f2a38cb8ab3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Terrain Textures/Dirt.png using Guid(f6c5b48ade7911647a3d1f2a38cb8ab3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0a2a035ebeace8b7fcf7589217cc2bfd') in 0.0613559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000154 seconds.
+  path: Assets/Mini Simple Characters Skeleton Demo/Models/mini simple skeleton demo.fbx
+  artifactKey: Guid(41f081d5c6d286c47a33bed3f84de79a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Mini Simple Characters Skeleton Demo/Models/mini simple skeleton demo.fbx using Guid(41f081d5c6d286c47a33bed3f84de79a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '197975184106d0f4d92fe2509a829f8e') in 0.0849116 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+  artifactKey: Guid(128e987d567d4e2c824d754223b3f3b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader using Guid(128e987d567d4e2c824d754223b3f3b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed7d4c9316855097ddcf3b174630750d') in 0.0302882 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000169 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+  artifactKey: Guid(fe393ace9b354375a9cb14cdbbc28be4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader using Guid(fe393ace9b354375a9cb14cdbbc28be4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '79f6c965183fe9848ace758d627c48ee') in 0.0250147 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000506 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+  artifactKey: Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader using Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '121a5f998db04b673b6ea7cf904d5369') in 0.0282347 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000302 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+  artifactKey: Guid(c8d12adcee749c344b8117cf7c7eb912) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader using Guid(c8d12adcee749c344b8117cf7c7eb912) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b3c1b5730c7843559b935f779450ff1e') in 0.0254177 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000348 seconds.
+  path: Assets/GeeZyyGames/Desert/fbx/green plant.fbx
+  artifactKey: Guid(d66ae216897e20b49869717df858cfdd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/fbx/green plant.fbx using Guid(d66ae216897e20b49869717df858cfdd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '78c0fbad6e8ba27111926105a56b667e') in 0.0844341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/GeeZyyGames/Desert/fbx/obstacle.fbx
+  artifactKey: Guid(084d850f9ab4f1f409ae783ed5bfc5b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/fbx/obstacle.fbx using Guid(084d850f9ab4f1f409ae783ed5bfc5b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff4eaa79cf3625a030c622b090c8161f') in 0.108824 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/seperate tile.prefab
-  artifactKey: Guid(0fc99cb2278e36140b61dde8fa2ef07e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/seperate tile.prefab using Guid(0fc99cb2278e36140b61dde8fa2ef07e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7f65b9cd5019ba1fa3ff016ac8243a93') in 0.0323403 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/gate.prefab
-  artifactKey: Guid(8689fae1cb8fc1941b92c78fd2f11307) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/gate.prefab using Guid(8689fae1cb8fc1941b92c78fd2f11307) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dd55be6b4a7d9625a41089378ea1b14e') in 0.0342287 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/rock.prefab
-  artifactKey: Guid(e258a22324b6add4c939003a5f496cf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/rock.prefab using Guid(e258a22324b6add4c939003a5f496cf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '39e1a105dd5075c280472febfdabfd6f') in 0.0286527 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000209 seconds.
-  path: Assets/GeeZyyGames/Forest/prefab/tree cut.prefab
-  artifactKey: Guid(91ddf59cf53e97f4f8a15e212727d1e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/prefab/tree cut.prefab using Guid(91ddf59cf53e97f4f8a15e212727d1e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ecda1440e9c594530cfd4fa4b760c595') in 0.0357471 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 44.912698 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/dark grass.001.mat
-  artifactKey: Guid(86142d460a88a5a4aa5375821c24262e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/dark grass.001.mat using Guid(86142d460a88a5a4aa5375821c24262e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f1d50b1ba6aa4b7098e2562f69804edb') in 0.1164811 seconds
+  Time since last request: 0.000039 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+  artifactKey: Guid(85187c2149c549c5b33f0cdb02836b17) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader using Guid(85187c2149c549c5b33f0cdb02836b17) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5c6ff3bbdedfa590118042d956d90dc9') in 0.0305933 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/Material.030.mat
-  artifactKey: Guid(0f8767b649023244894217094871027a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/Material.030.mat using Guid(0f8767b649023244894217094871027a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '041db604c809a1ad97f44b17986076b3') in 0.0272063 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000113 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/Material.015.mat
-  artifactKey: Guid(f4f868082c05157468cee3d42a2c1b3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/Material.015.mat using Guid(f4f868082c05157468cee3d42a2c1b3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '672ec9651af23c759eb244584601e3ff') in 0.0328941 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000112 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/Material.011.mat
-  artifactKey: Guid(771aa5b4040898c4fb026772b8ad91fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/Material.011.mat using Guid(771aa5b4040898c4fb026772b8ad91fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47ac9a4a2f0c748e4b830078f5761228') in 0.031818 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/Material.010.mat
-  artifactKey: Guid(dbccf1f2cae7cdf428d0137b2f92d4b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/Material.010.mat using Guid(dbccf1f2cae7cdf428d0137b2f92d4b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '845e24f7a6484fc2723153cf118e4e13') in 0.0303876 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000045 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/red .001.mat
-  artifactKey: Guid(5f89b7fdaf6079b4bb073dd37b0eb095) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/red .001.mat using Guid(5f89b7fdaf6079b4bb073dd37b0eb095) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '60b7269a6645611490fa9f6b2500186c') in 0.0342101 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000149 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/Material.005.mat
-  artifactKey: Guid(505b208e1cea0c7449874a34ce23ed98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/Material.005.mat using Guid(505b208e1cea0c7449874a34ce23ed98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aa4b0ef2d6e1a56be94e442520c8d15e') in 0.0438801 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.001134 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/green.001 1.mat
-  artifactKey: Guid(0e3faea89c2455d4280507dbb347466a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/green.001 1.mat using Guid(0e3faea89c2455d4280507dbb347466a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '55b80d2a80f3b4fe42334d924af6b5fa') in 0.0358532 seconds
+  Time since last request: 0.000252 seconds.
+  path: Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+  artifactKey: Guid(d82c1b31c7e74239bff1220585707d2b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt using Guid(d82c1b31c7e74239bff1220585707d2b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d950a942869012aeb3a036f51cab0a4') in 0.0213886 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000244 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/light pink.001.mat
-  artifactKey: Guid(90b7c3a4a7bac854faeb778d455a621c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/light pink.001.mat using Guid(90b7c3a4a7bac854faeb778d455a621c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7e2d98228d224351f8376c16de76feff') in 0.0352359 seconds
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.json
+  artifactKey: Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.json using Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64ea30badad97e9744570e6f2b5682fb') in 0.0350366 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000227 seconds.
+  path: Assets/GeeZyyGames/Desert/fbx/rock.fbx
+  artifactKey: Guid(42075e28bba011e429221b72e6deab7d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/fbx/rock.fbx using Guid(42075e28bba011e429221b72e6deab7d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd41a33513561e3fed6d3a614a0e1c6ae') in 0.0571319 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000274 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Log_1.fbx
+  artifactKey: Guid(f12a3ed37c1553f46a2806744d6b056e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Log_1.fbx using Guid(f12a3ed37c1553f46a2806744d6b056e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'facc6123cf2543149c6dc06bb7593891') in 0.0430816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000382 seconds.
+  path: Assets/LowPoly Environment Pack/Prefabs/Bush_1.prefab
+  artifactKey: Guid(d82a0024cf3346b4695544dd461fb02b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Prefabs/Bush_1.prefab using Guid(d82a0024cf3346b4695544dd461fb02b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '731c5ceb9706ee773adec21c63bcbab5') in 0.0629831 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/GeeZyyGames/Desert/fbx/grass.fbx
+  artifactKey: Guid(7b45bd778feb3614287f57dc365fc5bb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/fbx/grass.fbx using Guid(7b45bd778feb3614287f57dc365fc5bb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '70cb9a6d866e1fbe37bfc3302734ebc1') in 0.0697087 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.png
+  artifactKey: Guid(dffef66376be4fa480fb02b19edbe903) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.png using Guid(dffef66376be4fa480fb02b19edbe903) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eac9fdbcd15d222a21e3f348c7e75a23') in 0.0414101 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000174 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+  artifactKey: Guid(124c112a6e8f1a54e8b0870e881b56d8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph using Guid(124c112a6e8f1a54e8b0870e881b56d8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e547b1729e7df122f64939d9defac6b') in 0.0225557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000225 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(289c1b55c9541489481df5cc06664110) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(289c1b55c9541489481df5cc06664110) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7eb8d3aa101b41520a607495e00aa801') in 0.4958622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/GeeZyyGames/Desert/materials/Material.009.mat
+  artifactKey: Guid(4230ee0cc255b5d4f889c1be1ef656a7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/materials/Material.009.mat using Guid(4230ee0cc255b5d4f889c1be1ef656a7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b7979061c99a895b15204da47adb53c') in 0.0274927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/GeeZyyGames/Desert/materials/Material.007.mat
+  artifactKey: Guid(67143ec246f980c4c828371f7882a525) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/materials/Material.007.mat using Guid(67143ec246f980c4c828371f7882a525) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b0d77bae55838b589ea8d483a05aa8a5') in 0.0292851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000200 seconds.
+  path: Assets/GeeZyyGames/Desert/prefab/base.prefab
+  artifactKey: Guid(7acc7f48b17d26b4ba5fc81e673937dd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/prefab/base.prefab using Guid(7acc7f48b17d26b4ba5fc81e673937dd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04a987ca7eb0469527cb70c2c202b7c9') in 0.063924 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000553 seconds.
+  path: Assets/GeeZyyGames/Desert/materials/Material.014.mat
+  artifactKey: Guid(4a9b0b05c2d25974aa1293e58cf09e46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/materials/Material.014.mat using Guid(4a9b0b05c2d25974aa1293e58cf09e46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '89195adff5e7e05b14ddbe89e5e71bf8') in 0.0265001 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/GeeZyyGames/Desert/materials/Material.032.mat
+  artifactKey: Guid(22c610867e73419448e38fa083bf4be5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/materials/Material.032.mat using Guid(22c610867e73419448e38fa083bf4be5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2fcd839da3d614e5a7fed03f6e1dc8a') in 0.0461419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/GeeZyyGames/Desert/fbx/tree.fbx
+  artifactKey: Guid(bf5dd20fe4015e14bb6ad67f8a548563) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/fbx/tree.fbx using Guid(bf5dd20fe4015e14bb6ad67f8a548563) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5f9f0eba7a7b1b900cb0ce2a5d75e44') in 0.0465468 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/GeeZyyGames/Desert/prefab/small rock.prefab
+  artifactKey: Guid(8a08e661034047d4188437f2a37f694d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/prefab/small rock.prefab using Guid(8a08e661034047d4188437f2a37f694d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de5257766dea44035e9d0dc6383e99ac') in 0.07035 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/GeeZyyGames/Desert/prefab/floor.prefab
+  artifactKey: Guid(9359d8e656d4f3c4ca5df765ec45e0d8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/prefab/floor.prefab using Guid(9359d8e656d4f3c4ca5df765ec45e0d8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e26a2bf1eda4f1ff6c5084e1c1db403') in 0.0682111 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Bush_3.fbx
+  artifactKey: Guid(1e7949aa66587e540b15b43c6b92a25d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Bush_3.fbx using Guid(1e7949aa66587e540b15b43c6b92a25d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3ce5bb64f0436cec388d5497025ec956') in 0.0478346 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.019.mat
+  artifactKey: Guid(aab7704f68528f24088704654df1ce56) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.019.mat using Guid(aab7704f68528f24088704654df1ce56) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '495d78aa78486a6cecca8d3c5ea29e58') in 0.0340755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000223 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.029.mat
+  artifactKey: Guid(efb58ae85d3de9b48adffb27696ef0d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.029.mat using Guid(efb58ae85d3de9b48adffb27696ef0d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '89ae406832a2e8ae31b85228c90ac87b') in 0.0269319 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.008.mat
+  artifactKey: Guid(384517be7843e634bbc183dd7edec871) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.008.mat using Guid(384517be7843e634bbc183dd7edec871) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ac08edabdc8f2dbc7556845869504b3e') in 0.0426586 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000334 seconds.
+  path: Assets/GeeZyyGames/Forest/FBX/tree.fbx
+  artifactKey: Guid(6208183de28dbb74ea58ad827f9d8e70) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/FBX/tree.fbx using Guid(6208183de28dbb74ea58ad827f9d8e70) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dddc29e7eaa38bac866469ec00937899') in 0.0450206 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000224 seconds.
+  path: Assets/GeeZyyGames/Forest/prefab/bins.prefab
+  artifactKey: Guid(47ce9b17624c6a840b1cc948d1dee613) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/prefab/bins.prefab using Guid(47ce9b17624c6a840b1cc948d1dee613) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dfdcd5608e516d06b90dea91bd772fbe') in 0.0514714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/yellow.001 1.mat
+  artifactKey: Guid(f71063cf6a8db394899c55e9eda45ab7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/yellow.001 1.mat using Guid(f71063cf6a8db394899c55e9eda45ab7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4bab0abf0d3df4106acf858e2a131d81') in 0.0235094 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000197 seconds.
+  path: Assets/GeeZyyGames/Forest/prefab/gate.prefab
+  artifactKey: Guid(8689fae1cb8fc1941b92c78fd2f11307) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/prefab/gate.prefab using Guid(8689fae1cb8fc1941b92c78fd2f11307) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '13201cc96291593c05f18053ef506e6a') in 0.0497357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/GeeZyyGames/Forest/prefab/floor.prefab
+  artifactKey: Guid(12f66f610674cbe4ca52ad27da8977a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/prefab/floor.prefab using Guid(12f66f610674cbe4ca52ad27da8977a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c20599c6062fd9119f3c788a1151982') in 0.0550087 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/wood.006.mat
+  artifactKey: Guid(204466a49dedbb249b6698708cdb6310) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/wood.006.mat using Guid(204466a49dedbb249b6698708cdb6310) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ce6ccb4257b4c5a83e165a45db290517') in 0.0223573 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000132 seconds.
+  path: Assets/GeeZyyGames/Forest/FBX/tree cut without leaves.fbx
+  artifactKey: Guid(280ca153c64199444b527511094ea74c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/FBX/tree cut without leaves.fbx using Guid(280ca153c64199444b527511094ea74c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '63958991551346a057d011d43bdb95bd') in 0.0452422 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.034.mat
+  artifactKey: Guid(0be807ad82f4c8940bba723a9082d6b6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.034.mat using Guid(0be807ad82f4c8940bba723a9082d6b6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f55d8454fa86b870ac39839b3dfcec33') in 0.0254015 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/skin.002 1.mat
+  artifactKey: Guid(2bc03887f288aa44aa3e00bcd75091f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/skin.002 1.mat using Guid(2bc03887f288aa44aa3e00bcd75091f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8c5f93b1a0e51b08fffe3faeb85b1a9') in 0.0249023 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/GeeZyyGames/Forest/FBX/tree cut.fbx
+  artifactKey: Guid(f53d5f99ebd4a7d4cae02882259b2359) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/FBX/tree cut.fbx using Guid(f53d5f99ebd4a7d4cae02882259b2359) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bb6642635d29b8428bbd32f87bcb62bb') in 0.0455639 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/LowPoly Environment Pack/Prefabs/Plant_6.prefab
+  artifactKey: Guid(21cba551342e0284a87bcb1672a662d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Prefabs/Plant_6.prefab using Guid(21cba551342e0284a87bcb1672a662d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd37644d46e5ef861f9b3bd44b063e2ea') in 0.0635068 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/GeeZyyGames/Forest/materials/Material.010.mat
+  artifactKey: Guid(dbccf1f2cae7cdf428d0137b2f92d4b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/materials/Material.010.mat using Guid(dbccf1f2cae7cdf428d0137b2f92d4b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f6317a126daa0da26531df79c98c3d7d') in 0.0282028 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000152 seconds.
+  path: Assets/Tivan/Prefabs/KnightCharacter.prefab
+  artifactKey: Guid(b24a22bcaeab35247842c0ab6ff9001e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tivan/Prefabs/KnightCharacter.prefab using Guid(b24a22bcaeab35247842c0ab6ff9001e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0f9c0701c40dd66cfa738d11caf8b4dd') in 0.0636434 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 274
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Mini Simple Characters Skeleton Demo/Models/shield_wood.fbx
+  artifactKey: Guid(564dad649c6ef7f4b8d09bf439acb87b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Mini Simple Characters Skeleton Demo/Models/shield_wood.fbx using Guid(564dad649c6ef7f4b8d09bf439acb87b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1d437725f1e60236ed257d884fc79634') in 0.0532623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000027 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/Material.008.mat
-  artifactKey: Guid(384517be7843e634bbc183dd7edec871) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/Material.008.mat using Guid(384517be7843e634bbc183dd7edec871) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6ae889509f98af8c97dca0a4d3479f19') in 0.0460915 seconds
+  path: Assets/GeeZyyGames/Winter/Fbx/hut.fbx
+  artifactKey: Guid(e9f4d516649a10545809b443df5c825c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/hut.fbx using Guid(e9f4d516649a10545809b443df5c825c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7f82eb6271eb476193fe80f00b8c7d60') in 0.122045 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/GeeZyyGames/Forest/Scene/Forest.unity
+  artifactKey: Guid(cb06e0e8cc487f94ea483172b979c015) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/Scene/Forest.unity using Guid(cb06e0e8cc487f94ea483172b979c015) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '183fe57d9b09c3fdbba827c397ec1af4') in 0.0462288 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000351 seconds.
-  path: Assets/GeeZyyGames/Forest/materials/wood.005.mat
-  artifactKey: Guid(58a515b22767701489081d57e6dee151) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GeeZyyGames/Forest/materials/wood.005.mat using Guid(58a515b22767701489081d57e6dee151) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cf8fa6bd8b532e5dcef26372d9d94758') in 0.052075 seconds
+  Time since last request: 0.000377 seconds.
+  path: Assets/GeeZyyGames/Winter/Fbx/mountain.fbx
+  artifactKey: Guid(60d63eb8deab7db49abef71244e70a8f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/mountain.fbx using Guid(60d63eb8deab7db49abef71244e70a8f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4cce5848b6e7006617fcf9506d4d7888') in 0.0528552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/GeeZyyGames/Forest/prefab/tiles.prefab
+  artifactKey: Guid(4133dff5b89b88947905053968672806) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/prefab/tiles.prefab using Guid(4133dff5b89b88947905053968672806) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed6c7db3abd9a7f4a37d5f4aae5ac2c8') in 0.0481851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/GeeZyyGames/Forest/textures/tilesRF.png
+  artifactKey: Guid(2a029d9babb9de14d86b89e006da3bac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/textures/tilesRF.png using Guid(2a029d9babb9de14d86b89e006da3bac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '56af0b90ba7aac4958cb39c9f22f9315') in 0.0408547 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000293 seconds.
+  path: Assets/GeeZyyGames/Forest/prefab/seperate tile.prefab
+  artifactKey: Guid(0fc99cb2278e36140b61dde8fa2ef07e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/prefab/seperate tile.prefab using Guid(0fc99cb2278e36140b61dde8fa2ef07e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '599b857e47dda7f7bd5f29d830ea1caf') in 0.0466909 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/GeeZyyGames/Winter/materials/Material.026.mat
+  artifactKey: Guid(aeadadd07b69f8e478bf0a0754fde4be) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/materials/Material.026.mat using Guid(aeadadd07b69f8e478bf0a0754fde4be) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '41cc591ff6fa942bf9100503aaf6a6c2') in 0.0420277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000395 seconds.
+  path: Assets/GeeZyyGames/Winter/Fbx/bench.fbx
+  artifactKey: Guid(9ce0d4971dba68a4e942e6cf8fec1647) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/bench.fbx using Guid(9ce0d4971dba68a4e942e6cf8fec1647) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb06df2805221116f284d9d3e19cae90') in 0.0576179 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/GeeZyyGames/Winter/materials/mountains.mat
+  artifactKey: Guid(f1b92dd880036864d8e601bbcd6f4be5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/materials/mountains.mat using Guid(f1b92dd880036864d8e601bbcd6f4be5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2f932bfc677ba7a7e85c309134c52aa8') in 0.0410112 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/bench.prefab
+  artifactKey: Guid(fd0b58062d3fca84aaee5b5220bc2469) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/prefab/bench.prefab using Guid(fd0b58062d3fca84aaee5b5220bc2469) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1dd41343eaccae138dc055b9e16e3631') in 0.0584581 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000161 seconds.
+  path: Assets/GeeZyyGames/Forest/prefab/road cone.prefab
+  artifactKey: Guid(38b42e4fb30d65a4eb3c80e8015302f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/prefab/road cone.prefab using Guid(38b42e4fb30d65a4eb3c80e8015302f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da8b26ef8081c5dffd7f5437b43e2775') in 0.0570178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000209 seconds.
+  path: Assets/GeeZyyGames/Winter/Fbx/rock small.fbx
+  artifactKey: Guid(8c57699f6bd6b00418df848e0a126a06) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/rock small.fbx using Guid(8c57699f6bd6b00418df848e0a126a06) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb212f3063320e95059c8e1b6d75a3a9') in 0.0538061 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000193 seconds.
+  path: Assets/Little_GhostLP(FREE)/Material/Devil/Devil Head.mat
+  artifactKey: Guid(400f166a104594d4b975b7fa4ab7b3ba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Little_GhostLP(FREE)/Material/Devil/Devil Head.mat using Guid(400f166a104594d4b975b7fa4ab7b3ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd7b26dcebcd6b79a30a3776b1ec1e05c') in 0.042377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000194 seconds.
+  path: Assets/Little_GhostLP(FREE)/Texture/Hat/Witch Hat 1.png
+  artifactKey: Guid(d660644aab4ff2d45a55057a38d9f83a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Little_GhostLP(FREE)/Texture/Hat/Witch Hat 1.png using Guid(d660644aab4ff2d45a55057a38d9f83a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8357eca04be15eff3c0f68201483f008') in 0.0608193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/LowPoly Environment Pack/Demo/Scene 2/CameraTimeline Scene 2.playable
+  artifactKey: Guid(7d8e840bccf07be428829788e4f567f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/Demo/Scene 2/CameraTimeline Scene 2.playable using Guid(7d8e840bccf07be428829788e4f567f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '867cc8c3d1420034e286cef4f30484df') in 0.0694986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/rock small.prefab
+  artifactKey: Guid(5b798ac7f4f85d44dbae4348e8c5d2bc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/prefab/rock small.prefab using Guid(5b798ac7f4f85d44dbae4348e8c5d2bc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e6523b0923505862ecef8e295ae7de5c') in 0.0648073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Brown.7.mat
+  artifactKey: Guid(4fe563c5f58ef3f428825ed56c445b80) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Brown.7.mat using Guid(4fe563c5f58ef3f428825ed56c445b80) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cf62222e9e330bf0584d298ed5a3805c') in 0.0267188 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000404 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/tiles.prefab
+  artifactKey: Guid(719afc79c73e25e4ebb489f854e1a949) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/prefab/tiles.prefab using Guid(719afc79c73e25e4ebb489f854e1a949) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ceb0527169089d6ce2722f30b3badb2') in 0.0752911 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Little_GhostLP(FREE)/Material/Axe/Axe.mat
+  artifactKey: Guid(a3700889b6176874ba23b59b6cd3d206) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Little_GhostLP(FREE)/Material/Axe/Axe.mat using Guid(a3700889b6176874ba23b59b6cd3d206) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4da7cd60b1086f9a0fb8765998253bf0') in 0.0294946 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Brown.5.mat
+  artifactKey: Guid(123ed9969563dc5468cd867af56caab9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Brown.5.mat using Guid(123ed9969563dc5468cd867af56caab9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4241004a49877a751d1e7a8adc51644f') in 0.0302598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000271 seconds.
+  path: Assets/GeeZyyGames/Winter/materials/Material.003.mat
+  artifactKey: Guid(79c6a6fcc32af7348a3a6f22e6e4fa00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/materials/Material.003.mat using Guid(79c6a6fcc32af7348a3a6f22e6e4fa00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a13f590d776bc2106078d218136c0e26') in 0.0287079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000229 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/snowman.prefab
+  artifactKey: Guid(1d0f386946f57cd4bb6fb52985184525) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/prefab/snowman.prefab using Guid(1d0f386946f57cd4bb6fb52985184525) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fc2d1e0498fa7ab32686c95f4f473493') in 0.0680309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Materials/HumanDummy_Orange.mat
+  artifactKey: Guid(df81ddc38bae7e945a835735059fe898) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Materials/HumanDummy_Orange.mat using Guid(df81ddc38bae7e945a835735059fe898) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '99b8d147cea77e56883d05db23f67e8d') in 0.0619189 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Little_GhostLP(FREE)/Material/Ghost Kid/Ghost Kid Skin01 1.mat
+  artifactKey: Guid(49a38f9c1c9b95a4fb4b6b08e7c88ef8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Little_GhostLP(FREE)/Material/Ghost Kid/Ghost Kid Skin01 1.mat using Guid(49a38f9c1c9b95a4fb4b6b08e7c88ef8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fdf1b08b23c3ea1c86c6fe3661662373') in 0.0430364 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Green.12.mat
+  artifactKey: Guid(546fdfe5df99cb34bb14981f56cfca29) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Green.12.mat using Guid(546fdfe5df99cb34bb14981f56cfca29) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7dcee5f1621226a05742ab05df4ec1a8') in 0.0430136 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000267 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Yellow.4.mat
+  artifactKey: Guid(779672b87a6027e4fb52bd5c47f2c110) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Yellow.4.mat using Guid(779672b87a6027e4fb52bd5c47f2c110) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '25ce5755e6c3899aa92f0cfaf3191e67') in 0.0435226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000153 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Green.10.mat
+  artifactKey: Guid(aa67d82998ecf8841a3adf9bfa27b1c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Green.10.mat using Guid(aa67d82998ecf8841a3adf9bfa27b1c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ceaf0855bc21b1506a59b213b10961a3') in 0.0453833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000115 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Yellow.1.mat
+  artifactKey: Guid(a13e4ebaa5a967d44b6836ec8e9e2f89) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Yellow.1.mat using Guid(a13e4ebaa5a967d44b6836ec8e9e2f89) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b7742df652055b77cf388b10375321e9') in 0.0449928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000172 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Orange.2.mat
+  artifactKey: Guid(a57c77f070e349e428256669c403a9c5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Orange.2.mat using Guid(a57c77f070e349e428256669c403a9c5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b289142b1a27bf4fb477ef43ee638af') in 0.0426159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000253 seconds.
+  path: Assets/Mini Simple Characters Skeleton Demo/Readme/Scripts/Readme.cs
+  artifactKey: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Mini Simple Characters Skeleton Demo/Readme/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9a757670734576204f842ae0bc5a5c4f') in 0.0240322 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Materials/Green.1.mat
+  artifactKey: Guid(05c3b35dce48bfb44a9ce93ae526df18) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Materials/Green.1.mat using Guid(05c3b35dce48bfb44a9ce93ae526df18) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aab0a49081c1189362c24c09b3010ba0') in 0.0253364 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000198 seconds.
+  path: Assets/Mini Simple Characters Skeleton Demo/Readme/Icons/Readme_Builder.png
+  artifactKey: Guid(407619c5c19a54982b3880b5a085c597) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Mini Simple Characters Skeleton Demo/Readme/Icons/Readme_Builder.png using Guid(407619c5c19a54982b3880b5a085c597) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76a5395c0dafb73dc88822d86d05d30b') in 0.0359544 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000195 seconds.
+  path: Assets/Mini Simple Characters Skeleton Demo/Prefabs/Characters/mini simple skeleton demo.prefab
+  artifactKey: Guid(4a46e821c58b5cd42b14eaab6d197266) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Mini Simple Characters Skeleton Demo/Prefabs/Characters/mini simple skeleton demo.prefab using Guid(4a46e821c58b5cd42b14eaab6d197266) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c2279a9805069f6eecc959f44d4a3089') in 0.0659011 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/bridge.fbx
+  artifactKey: Guid(1966b62cea9e30842823d0e4238a86ad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/bridge.fbx using Guid(1966b62cea9e30842823d0e4238a86ad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f989f44a520ec00b4b4c2cce19af2b1c') in 0.0642397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/GeeZyyGames/Winter/Fbx/base.fbx
+  artifactKey: Guid(6c62235a87e599f41a81a09437e72c6c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/base.fbx using Guid(6c62235a87e599f41a81a09437e72c6c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b107c1a5ec8b05f5fc81df853d9c8596') in 0.057036 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/GeeZyyGames/Winter/materials/brown.002.mat
+  artifactKey: Guid(a9374f2339f75db47bd5f6d11c6d42c6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/materials/brown.002.mat using Guid(a9374f2339f75db47bd5f6d11c6d42c6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '33cd28559bc5c6512255f761b1852e29') in 0.0270008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/GeeZyyGames/Winter/Fbx/flower.fbx
+  artifactKey: Guid(4f68a7ad3363e9046b65398c5d68a7a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/flower.fbx using Guid(4f68a7ad3363e9046b65398c5d68a7a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9af284fc48566fbf125892ec7e6d8849') in 0.0438739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/pine tree 2.fbx
+  artifactKey: Guid(4bfcc6b28bc494349b88dd14b3ad45c1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/pine tree 2.fbx using Guid(4bfcc6b28bc494349b88dd14b3ad45c1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bfdcb097dedf1cffaa52ff29a5cafbfb') in 0.0578332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/rock 3.fbx
+  artifactKey: Guid(1da2b4f1298e5c143bd104e4daaf866a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/rock 3.fbx using Guid(1da2b4f1298e5c143bd104e4daaf866a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '181d90f9c32238f4bd30897443b8362e') in 0.0585572 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/sign 1.fbx
+  artifactKey: Guid(d7468c1b70eaa614a9bb65b9463ae5cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/sign 1.fbx using Guid(d7468c1b70eaa614a9bb65b9463ae5cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b33fc13e47acae729204ac5b1529ee8b') in 0.0525901 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000172 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/grass 1 (2) Variant.prefab
+  artifactKey: Guid(3b3e6f430e8e18c439a982487072d7b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/grass 1 (2) Variant.prefab using Guid(3b3e6f430e8e18c439a982487072d7b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b217011ef1267f177ff4553f9dba2183') in 0.0762704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/fence Variant.prefab
+  artifactKey: Guid(c0a81d9535c0d074f8d7ba83a75f1c24) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/fence Variant.prefab using Guid(c0a81d9535c0d074f8d7ba83a75f1c24) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ccf9661e8c1c2ec86df4c1573541e385') in 0.061689 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/grass 2 (2) Variant.prefab
+  artifactKey: Guid(205ea881240798e41bb2b41e5fdf1bde) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/grass 2 (2) Variant.prefab using Guid(205ea881240798e41bb2b41e5fdf1bde) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6174f48b5de50229b6f8b6a88a7a9f3d') in 0.0646114 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/Full Wall Variant.prefab
+  artifactKey: Guid(35e59d4300ce92246a680475ae4c7409) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/Full Wall Variant.prefab using Guid(35e59d4300ce92246a680475ae4c7409) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0f53a4827a853379a1ac4eb3fe436aa2') in 0.0641072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/tree 1.fbx
+  artifactKey: Guid(d02df1693a84fca4db1950ab0655b5ff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/tree 1.fbx using Guid(d02df1693a84fca4db1950ab0655b5ff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd8c340b96b90b3d97f25124862393a8') in 0.0624231 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/rock 5.fbx
+  artifactKey: Guid(ddf29b74f8fa32943acd66316813713a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/rock 5.fbx using Guid(ddf29b74f8fa32943acd66316813713a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6161aee5b2fb285530a9256220c459a2') in 0.0452171 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c96d7488a8180f95d975f1793f35f80') in 0.0787038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/tree no leaves (2) Variant.prefab
+  artifactKey: Guid(fd4425bed7181f1428da8737487915d5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/tree no leaves (2) Variant.prefab using Guid(fd4425bed7181f1428da8737487915d5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76e83f82ae29a771ef8f6f68fa3c8caf') in 0.0808739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Blink/Art/Animations/Combat/Buff.fbx
+  artifactKey: Guid(8f0e32dcca81a4e4f87c78bfe2b97005) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Combat/Buff.fbx using Guid(8f0e32dcca81a4e4f87c78bfe2b97005) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bd8faaae4146d49f82d8f72905847a92') in 0.0752783 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/pine tree 2 (3) Variant.prefab
+  artifactKey: Guid(daad19c035ee9754595afeba9c5be924) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/pine tree 2 (3) Variant.prefab using Guid(daad19c035ee9754595afeba9c5be924) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64293dead603759a810a296e4021330b') in 0.0625304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/tree trunk.fbx
+  artifactKey: Guid(10a79c0627451b54eb29dab6f41d0563) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/FBX/tree trunk.fbx using Guid(10a79c0627451b54eb29dab6f41d0563) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1376c2069bd404e55788f868877c7e16') in 0.0600096 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/base.prefab
+  artifactKey: Guid(57990484f845dd54b865c731e0756f04) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/prefab/base.prefab using Guid(57990484f845dd54b865c731e0756f04) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be0411424564aad33ba2d926cd77f65a') in 0.0628741 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/GeeZyyGames/Desert/textures/tiled rocks.png
+  artifactKey: Guid(323d6c0cfcad73f49b59fad7e95730d6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/textures/tiled rocks.png using Guid(323d6c0cfcad73f49b59fad7e95730d6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73db9771a3636cf36a5c6dc5a834906a') in 0.041556 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/GeeZyyGames/Desert/prefab/gate.prefab
+  artifactKey: Guid(52e1dee952ba5c245b53b9b746805eb7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/prefab/gate.prefab using Guid(52e1dee952ba5c245b53b9b746805eb7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8bf47fb708ab864602a5a68f8f7a6327') in 0.0583661 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Blink/Art/Animations/Movement/WalkBackward.fbx
+  artifactKey: Guid(8d55f6f9b242d5b41bfa11d806d6e5be) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Movement/WalkBackward.fbx using Guid(8d55f6f9b242d5b41bfa11d806d6e5be) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '750f2a3aa674d76a5f714cb1ecf07eb3') in 0.0688657 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Blink/Art/Animations/Movement/StrafeRight.fbx
+  artifactKey: Guid(087092adc27465a41a8f07804f3c0178) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Movement/StrafeRight.fbx using Guid(087092adc27465a41a8f07804f3c0178) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'afec8a9c91d2729212baa51293d8ea1a') in 0.0741818 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Blink/Art/Animations/Movement/Sprint.fbx
+  artifactKey: Guid(331325ad267979b4581ef577e6bb5edc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Movement/Sprint.fbx using Guid(331325ad267979b4581ef577e6bb5edc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '02a77c60f00271d6124f6d5b6ed74e28') in 0.07034 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/GeeZyyGames/Desert/Scene/Desert/Lightmap-0_comp_dir.png
+  artifactKey: Guid(b976e50b35e3c46d48999094a461c42d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/Scene/Desert/Lightmap-0_comp_dir.png using Guid(b976e50b35e3c46d48999094a461c42d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d9038e7188f83f2a45796acbc1b50d2') in 0.0533628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000148 seconds.
+  path: Assets/Blink/Art/Animations/Movement/WalkForwardLeft.fbx
+  artifactKey: Guid(42e1f4636848ea643a491b1f4517bd93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Movement/WalkForwardLeft.fbx using Guid(42e1f4636848ea643a491b1f4517bd93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e51cec02d61c0750684f7f8c6e295989') in 0.0662244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Blink/Art/Animations/Gathering/Gathering.fbx
+  artifactKey: Guid(94dc1b6b5c7ecbb4382f5a25d5a488f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Gathering/Gathering.fbx using Guid(94dc1b6b5c7ecbb4382f5a25d5a488f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7d032a552b45bddca97beaaa00359c69') in 0.0777221 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/GeeZyyGames/Winter/Fbx/fence single.fbx
+  artifactKey: Guid(a79f313f5563992479f438fbde978a03) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Fbx/fence single.fbx using Guid(a79f313f5563992479f438fbde978a03) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c1ccb54677fb28d10722da1e7ce458b8') in 0.0431969 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/GeeZyyGames/Desert/materials/Material.017.mat
+  artifactKey: Guid(b32922ede0c29c44198edcc6ad8df2a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/materials/Material.017.mat using Guid(b32922ede0c29c44198edcc6ad8df2a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ede1a0e205b48af1d7a08b7533d1d7b') in 0.0312304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/GeeZyyGames/Desert/materials/Material.016.mat
+  artifactKey: Guid(ae43cbd767aadf8449af7fe9588d4df2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/materials/Material.016.mat using Guid(ae43cbd767aadf8449af7fe9588d4df2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1c69a7f7dd2718e18d77a6f98b75b9a') in 0.0241617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000151 seconds.
+  path: Assets/GeeZyyGames/Winter/Scene/Winter/ReflectionProbe-0.exr
+  artifactKey: Guid(e4fe9b0482a9542da9c8ad6ad1c76caa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Scene/Winter/ReflectionProbe-0.exr using Guid(e4fe9b0482a9542da9c8ad6ad1c76caa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f0389de088f34d8bc412ffaf10d3f7ec') in 0.0681253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Pine_Tree_03_logs.prefab
+  artifactKey: Guid(244ce2af788c0c346b86cbc0473811b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Pine_Tree_03_logs.prefab using Guid(244ce2af788c0c346b86cbc0473811b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '67c6403610ef514d46b29f5c5c5dd79c') in 0.0982618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Pine_Tree_03_stump.prefab
+  artifactKey: Guid(c8b350551fbedc84c8025d7d29f3a018) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Pine_Tree_03_stump.prefab using Guid(c8b350551fbedc84c8025d7d29f3a018) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7072daeb943893a3b478e6d3db879bc6') in 0.0755558 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Fruit_Tree_Foliage_Mat.mat
+  artifactKey: Guid(0a1f44318dd467a45bfef81ad0e8855a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Fruit_Tree_Foliage_Mat.mat using Guid(0a1f44318dd467a45bfef81ad0e8855a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cf6dedf8a3fb9e524ec06f263c70f13e') in 0.2925685 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Pine_Tree_Trunk_Mat.mat
+  artifactKey: Guid(f43a7dc4f39c5654a8211b83259e32a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Pine_Tree_Trunk_Mat.mat using Guid(f43a7dc4f39c5654a8211b83259e32a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f39fb5d1fd9fabac2800faaf5fb5d160') in 0.2801416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Shaders/PT_Water_Shader.shader
+  artifactKey: Guid(39cf68574afc7f248bd78a99c3800e00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Shaders/PT_Water_Shader.shader using Guid(39cf68574afc7f248bd78a99c3800e00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c28a81aa82a62a9f251bbd5890287056') in 0.0292968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000303 seconds.
+  path: Assets/GeeZyyGames/Forest/Scene/Forest/Lightmap-0_comp_dir.png
+  artifactKey: Guid(47cdd6128ef7543668faf0c4a73d0a3d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Forest/Scene/Forest/Lightmap-0_comp_dir.png using Guid(47cdd6128ef7543668faf0c4a73d0a3d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '39819e07ae876ed36baa9edeb6e5c498') in 0.0625976 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Textures/PT_Generic_Tree_Leaves_01.png
+  artifactKey: Guid(f2ee3ef6a109f0f4b8bfd6f7c1e310f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Textures/PT_Generic_Tree_Leaves_01.png using Guid(f2ee3ef6a109f0f4b8bfd6f7c1e310f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'abe360ecb3f36680ff1176c929536d25') in 0.074425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000289 seconds.
+  path: Assets/Blink/Art/Animations/Movement/RollBackward.fbx
+  artifactKey: Guid(bbe806054f2ac8943b83bcb37902197d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Movement/RollBackward.fbx using Guid(bbe806054f2ac8943b83bcb37902197d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '16c47e713ac9a32e1c2b972c2447622a') in 0.0772247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Textures/PT_Ground_Generic_03.png
+  artifactKey: Guid(e0b09c625cee17a48b22b2cf949cd320) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Textures/PT_Ground_Generic_03.png using Guid(e0b09c625cee17a48b22b2cf949cd320) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b0ad3f270501dd03d5c8de28ac7a7c7') in 0.074117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Idles/HumanF@Idle02-Idle01.fbx
+  artifactKey: Guid(3da359268264e0d4db38c1ce951c30ca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Idles/HumanF@Idle02-Idle01.fbx using Guid(3da359268264e0d4db38c1ce951c30ca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a33c2299d5f9d21a3311df334db3e4c6') in 0.0646561 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Idles/HumanF@Idle01-Idle02.fbx
+  artifactKey: Guid(383afa9ae798a0c4eb2fb43e0a84b66b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Idles/HumanF@Idle01-Idle02.fbx using Guid(383afa9ae798a0c4eb2fb43e0a84b66b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e9540d7d3d6a52be54b8c697263b036') in 0.0675764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Idles/HumanM@Idle01-Idle02.fbx
+  artifactKey: Guid(02f82df7d301d274883b41f32dca59a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Idles/HumanM@Idle01-Idle02.fbx using Guid(02f82df7d301d274883b41f32dca59a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e07400503bafca6d5f3c7c69bf167d89') in 0.0520303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Textures/PT_Rocks_01.png
+  artifactKey: Guid(a195a893970f3ab4990bd06e18a0b308) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Textures/PT_Rocks_01.png using Guid(a195a893970f3ab4990bd06e18a0b308) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c0eb8dd0cd138704b07345a07b186792') in 0.0640396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/Tivan/Low Poly 3D Male Knight Fantasy Character/Materials/Textures/MainCharacterTexture.png
+  artifactKey: Guid(5f12f8bca70ebc8468b340ed6835082a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tivan/Low Poly 3D Male Knight Fantasy Character/Materials/Textures/MainCharacterTexture.png using Guid(5f12f8bca70ebc8468b340ed6835082a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '502900f54b10cb8ed910b6ab58d53482') in 0.0489835 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/GeeZyyGames/Winter/Scene/Winter/LightingData.asset
+  artifactKey: Guid(810f05b3dd48d4d4c89979cb66f7d4c5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/Scene/Winter/LightingData.asset using Guid(810f05b3dd48d4d4c89979cb66f7d4c5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd37d2e634e231ab74a4d939c53a7a1f3') in 0.0440454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Fruit_Tree_01_pears.prefab
+  artifactKey: Guid(b62637568d07eb141b948ab45ea8c3d4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Fruit_Tree_01_pears.prefab using Guid(b62637568d07eb141b948ab45ea8c3d4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4efbb041d69018f68bb2c2088eedd31e') in 0.0764927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Rocks/PT_Menhir_Rock_02.fbx
+  artifactKey: Guid(e0fe1b80592a0144babd1bf297ad32ad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Rocks/PT_Menhir_Rock_02.fbx using Guid(e0fe1b80592a0144babd1bf297ad32ad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff1bf82557078582782a8d1c006d2120') in 0.0506031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanM-Basic@Walk.controller
+  artifactKey: Guid(d5eefa1c84d13d44b85dfe8499a4dcc4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanM-Basic@Walk.controller using Guid(d5eefa1c84d13d44b85dfe8499a4dcc4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '43489487fc02291ee5a46308bd33f993') in 0.0594664 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanF-Basic@Sprint.overrideController
+  artifactKey: Guid(dde977d505eb65c428fad8c90aa747c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanF-Basic@Sprint.overrideController using Guid(dde977d505eb65c428fad8c90aa747c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8a7e84402defaa75d7040847fbd68fe8') in 0.066655 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanF-Basic@Talking.overrideController
+  artifactKey: Guid(5bf900a9cb7304a47843d6367787218c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanF-Basic@Talking.overrideController using Guid(5bf900a9cb7304a47843d6367787218c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f942172f0ca7745aaef492cd2f2201ea') in 0.0959174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Idles/HumanM@Idle02-Idle01.fbx
+  artifactKey: Guid(e23ec565e5d40ad4d94e0af6010f22c8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Idles/HumanM@Idle02-Idle01.fbx using Guid(e23ec565e5d40ad4d94e0af6010f22c8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f7ed12fcc29a283b4cde491befbc2a27') in 0.0455068 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Plants/PT_Grass_02.fbx
+  artifactKey: Guid(8c71f03fcb0c13644a30696cafc5cda8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Plants/PT_Grass_02.fbx using Guid(8c71f03fcb0c13644a30696cafc5cda8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '005d6f9eb55c2f84d98c93fcd12e228b') in 0.0673945 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanM-Basic@Talking.controller
+  artifactKey: Guid(8cd926921e91c4a45ac01d892de6feed) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanM-Basic@Talking.controller using Guid(8cd926921e91c4a45ac01d892de6feed) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e128a8eb3a851dd35f42650d9d099cbd') in 0.0330491 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Skybox_mat.mat
+  artifactKey: Guid(59573b088aaea0442bf29e0a0e9d1339) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Skybox_mat.mat using Guid(59573b088aaea0442bf29e0a0e9d1339) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '14be67dbc07c983b2bcaaa4c38c547bf') in 0.0875282 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Eyes.mat
+  artifactKey: Guid(7726c302197b98f4ab78e0270ffc7b2f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Eyes.mat using Guid(7726c302197b98f4ab78e0270ffc7b2f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb560dded7e11d39e4d064ae27bc93b8') in 0.1708833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Pine_Tree_03_dead.fbx
+  artifactKey: Guid(021e9eaa88033da4c94bcdeddffe6562) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Pine_Tree_03_dead.fbx using Guid(021e9eaa88033da4c94bcdeddffe6562) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5811eb9e674191e54b1175ac8aadbf6f') in 0.0686543 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Pine_Tree_03_dead_cut.fbx
+  artifactKey: Guid(3b8d3c0077d69eb4db5ee5754518f067) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Pine_Tree_03_dead_cut.fbx using Guid(3b8d3c0077d69eb4db5ee5754518f067) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f6c1a834ebf34e90bbe43fcec85cf759') in 0.0494046 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Accessories.mat
+  artifactKey: Guid(39ae67ede742d8c47ab9068a6d2707a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Accessories.mat using Guid(39ae67ede742d8c47ab9068a6d2707a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '18129a038633e5c0d1bc327ec986fa45') in 0.1539798 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Village/Prefabs/Modular/Bridge/PT_Wooden_Bridge_02.prefab
+  artifactKey: Guid(46f8d17b9eeef754ebc1008196f84bdd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Village/Prefabs/Modular/Bridge/PT_Wooden_Bridge_02.prefab using Guid(46f8d17b9eeef754ebc1008196f84bdd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ddbc55b3589062f43fe6a0bf8fcb75c8') in 0.0763797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Meshes_Humans/StylizedHumanMale_Face1.fbx
+  artifactKey: Guid(1f5e1f35102e339459ae10bcf684ee2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Meshes_Humans/StylizedHumanMale_Face1.fbx using Guid(1f5e1f35102e339459ae10bcf684ee2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8a185cf43a52ab8c1f729647dec7035a') in 0.0640439 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 165
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Prefabs_Humans/HumanMale_Character_Free.prefab
+  artifactKey: Guid(4f46098734d87e24490aef9267915ad2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Prefabs_Humans/HumanMale_Character_Free.prefab using Guid(4f46098734d87e24490aef9267915ad2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4fb57a89ad397ced6afae179897a2c2d') in 0.18315 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 282
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Meshes_Humans/StylizedHumanMale_Eyebrow1.fbx
+  artifactKey: Guid(7144ca39c8def44479cb396ea320624a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Meshes_Humans/StylizedHumanMale_Eyebrow1.fbx using Guid(7144ca39c8def44479cb396ea320624a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'db82e47a1dfdaa1be214062236ec6b32') in 0.0429838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Fruit_Tree_01_logs.fbx
+  artifactKey: Guid(268a14e7ef45f1542a7d335b0a20d200) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Fruit_Tree_01_logs.fbx using Guid(268a14e7ef45f1542a7d335b0a20d200) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a3df7d04217944b3b0f43c0a79f03ff') in 0.0456748 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/rock 3 Variant.prefab
+  artifactKey: Guid(5f36d9e34e932e24fa5589b321a9464c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/rock 3 Variant.prefab using Guid(5f36d9e34e932e24fa5589b321a9464c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6bbb205b7ee2fc6d2d0f9dfa2ed29cac') in 0.0594302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Fruit_Tree_01_dead_cut.fbx
+  artifactKey: Guid(ddcbcdd7a43212c4d86fe33f77dac074) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Fruit_Tree_01_dead_cut.fbx using Guid(ddcbcdd7a43212c4d86fe33f77dac074) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ba1a0d2f58cc564477d2a3426218b935') in 0.0552487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Blink/Art/Animations/Combat/SpellCast.fbx
+  artifactKey: Guid(6f0c27552a65e8a448a4eccc9851277b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Combat/SpellCast.fbx using Guid(6f0c27552a65e8a448a4eccc9851277b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '578d236ed95dea95aa860eea44217d75') in 0.0906008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 162
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyes_Normal.png
+  artifactKey: Guid(385ad83120284f141ab6bc1d7faee193) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyes_Normal.png using Guid(385ad83120284f141ab6bc1d7faee193) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ddd39f3f44f87991983bfb622641447') in 0.0390362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyebrows_Normal.png
+  artifactKey: Guid(6c9a630e98e5d534f84a7a4fc8613fd1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyebrows_Normal.png using Guid(6c9a630e98e5d534f84a7a4fc8613fd1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '776b99192727198348af0954fb4c814e') in 0.0428524 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000264 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_1_Roughness.png
+  artifactKey: Guid(aa421fbf2a3cd4141b562bb7f623769b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_1_Roughness.png using Guid(aa421fbf2a3cd4141b562bb7f623769b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '79a3a7b41e4ec5fa2444df37d3d518dd') in 0.0574643 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000171 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyes_Metallic.png
+  artifactKey: Guid(07d4225cc2084214e9f420858da9526f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyes_Metallic.png using Guid(07d4225cc2084214e9f420858da9526f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dddf07f071e3d19d935bb9a64ebe056d') in 0.0431679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000104 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_1_Normal.png
+  artifactKey: Guid(b5b8b0556071abf46886ebf5c8a1d67a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_1_Normal.png using Guid(b5b8b0556071abf46886ebf5c8a1d67a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7485a5eaa6316cd4d5bf4c03784f55e2') in 0.0458316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000289 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_2_BaseColor.png
+  artifactKey: Guid(6c93c2186a6642e4386272101c5d5516) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_2_BaseColor.png using Guid(6c93c2186a6642e4386272101c5d5516) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cdb47130c45d535e000d4325634cc33b') in 0.0654621 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000398 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyes_AO.png
+  artifactKey: Guid(74809c74ff2be254a97a7b3274172bcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Eyes_AO.png using Guid(74809c74ff2be254a97a7b3274172bcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37f12cc48c92dcfc1cfdc4abf0fba72c') in 0.0476576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_2_Normal.png
+  artifactKey: Guid(9ae2fb8e01588b3439fc011662249965) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Hair_2_Normal.png using Guid(9ae2fb8e01588b3439fc011662249965) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '501325ee03432ca612354b17e159767d') in 0.0700931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Fruit_Tree_01_green_cut.prefab
+  artifactKey: Guid(c0fdfdeafe3a1404a8766f946dd531d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Fruit_Tree_01_green_cut.prefab using Guid(c0fdfdeafe3a1404a8766f946dd531d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb39a4695bc6bd5a2099a1994667a1b2') in 0.0834816 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/HumanF@Walk01_ForwardLeft.fbx
+  artifactKey: Guid(59b6f459adee1bf4cbe2053a8f8c9f7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/HumanF@Walk01_ForwardLeft.fbx using Guid(59b6f459adee1bf4cbe2053a8f8c9f7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6dea3f502cca85a04c9e5544edbfbdef') in 0.0605395 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Turn/HumanF@Turn01_Right [RM].fbx
+  artifactKey: Guid(2ed6dc6d4b1abd94795f5055763eaabf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Turn/HumanF@Turn01_Right [RM].fbx using Guid(2ed6dc6d4b1abd94795f5055763eaabf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '36c36b9c6c4fe702f5cc604d6d3cfb4d') in 0.0483212 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/HumanF@Walk01_BackwardLeft.fbx
+  artifactKey: Guid(873980f978ad4ae498266ffafd5bf1d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/HumanF@Walk01_BackwardLeft.fbx using Guid(873980f978ad4ae498266ffafd5bf1d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed90e5ab178a55fb0a785f7dbfc61b24') in 0.0635915 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Sprint/HumanF@Sprint01_ForwardLeft.fbx
+  artifactKey: Guid(7d72514b5071ccb46ac02f8e39961eb0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Sprint/HumanF@Sprint01_ForwardLeft.fbx using Guid(7d72514b5071ccb46ac02f8e39961eb0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fa3b8c395f9f998b3b96ceb3e132fc49') in 0.064339 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01 [RM].fbx
+  artifactKey: Guid(c337eaab751341e43ac0ba1c83ead291) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Jump/HumanM@Jump01 [RM].fbx using Guid(c337eaab751341e43ac0ba1c83ead291) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23f82e3792b3172a58994705fc0bd4c4') in 0.0537359 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Run/HumanM@Run01_Backward.fbx
+  artifactKey: Guid(292090fc357178941bcfe32cff4dea3c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Run/HumanM@Run01_Backward.fbx using Guid(292090fc357178941bcfe32cff4dea3c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e4fdcf1f03c4d2916147da01c8f304e6') in 0.0707462 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Jump/HumanF@Jump01.fbx
+  artifactKey: Guid(d0d93c131bda12e4bb9798ea4aefb6cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Jump/HumanF@Jump01.fbx using Guid(d0d93c131bda12e4bb9798ea4aefb6cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '34cc876300c76eda6b4bf086da73dea3') in 0.0629251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Turn/HumanF@Turn01_Left.fbx
+  artifactKey: Guid(96f409073e6fbf049961616070440186) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Turn/HumanF@Turn01_Left.fbx using Guid(96f409073e6fbf049961616070440186) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5aceb9bc64d4c1ba5e516f34414e53b2') in 0.0737457 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Materials_ArmorsHumans/StarterArmor_1.mat
+  artifactKey: Guid(bd95d05da092ee546bb149f526e4d054) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Materials_ArmorsHumans/StarterArmor_1.mat using Guid(bd95d05da092ee546bb149f526e4d054) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e493591ac8cbe14f8460f26c17aa732a') in 0.2482241 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Textures_ArmorsHumans/StarterArmor_BaseColor3.png
+  artifactKey: Guid(9a7bb3ecfa19c5a43bf96ea260592d61) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Textures_ArmorsHumans/StarterArmor_BaseColor3.png using Guid(9a7bb3ecfa19c5a43bf96ea260592d61) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1d9805791e186b04b8b3f43287e38a9e') in 0.0710388 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000203 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Social/Conversation/HumanM@Talk01.fbx
+  artifactKey: Guid(5277e5180e302184fb73653674a14c85) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Social/Conversation/HumanM@Talk01.fbx using Guid(5277e5180e302184fb73653674a14c85) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '772b12b5c27d350c392bc087d844b1be') in 0.0454477 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Textures_ArmorsHumans/StarterArmor_Roughness.png
+  artifactKey: Guid(314f5ca462484d942a2f2afa0c3652dd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Textures_ArmorsHumans/StarterArmor_Roughness.png using Guid(314f5ca462484d942a2f2afa0c3652dd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6a8040ae34d41dbc8b30386be26d628f') in 0.0755641 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000240 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Turn/HumanM@Turn01_Right [RM].fbx
+  artifactKey: Guid(04a8218d40d89874a8ba9bfc00ec8037) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Turn/HumanM@Turn01_Right [RM].fbx using Guid(04a8218d40d89874a8ba9bfc00ec8037) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0f2b4e3653dd23b75276c0cc45641158') in 0.0641125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_ForwardRight [RM].fbx
+  artifactKey: Guid(a7d450fa4f07a3f4e9fcb7894d556674) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_ForwardRight [RM].fbx using Guid(a7d450fa4f07a3f4e9fcb7894d556674) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '21945246928640681c695039e5f3e3e8') in 0.085605 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_ForwardRight [RM].fbx
+  artifactKey: Guid(4ce97366434c71842934c916abcd2665) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_ForwardRight [RM].fbx using Guid(4ce97366434c71842934c916abcd2665) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b7aadea6e12bcd9a5cdbc2846d6aaef6') in 0.0730659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_BackwardRight [RM].fbx
+  artifactKey: Guid(82cd4b80fd909174cb0e0de6bdfc6e65) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_BackwardRight [RM].fbx using Guid(82cd4b80fd909174cb0e0de6bdfc6e65) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8245c9ec3697c1369ecdc337cc67f19a') in 0.0648339 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_Forward [RM].fbx
+  artifactKey: Guid(60ce564cb0bcd8c4bba6cecbf7c3703f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Sprint/RootMotion/HumanM@Sprint01_Forward [RM].fbx using Guid(60ce564cb0bcd8c4bba6cecbf7c3703f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b5be195444bcc0054b7d46eb93701a89') in 0.0549051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_Right [RM].fbx
+  artifactKey: Guid(a6234aa106c48fa41996e3aff4b3f6a7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Run/RootMotion/HumanM@Run01_Right [RM].fbx using Guid(a6234aa106c48fa41996e3aff4b3f6a7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd30cb1e80abf4cc0a0debd0b8e032ee4') in 0.0652041 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_BackwardLeft [RM].fbx
+  artifactKey: Guid(32a22e7e9a5ca8347bd2c192ab3af821) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_BackwardLeft [RM].fbx using Guid(32a22e7e9a5ca8347bd2c192ab3af821) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b43996f34e49fa95d1ed0ea18a6ae09d') in 0.0689153 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_Right [RM].fbx
+  artifactKey: Guid(6db4b1026ab60f8408ec34bbf311f777) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Walk/RootMotion/HumanF@Walk01_Right [RM].fbx using Guid(6db4b1026ab60f8408ec34bbf311f777) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '212f2da2a882fd1865172eabcfa2797f') in 0.067212 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Run/RootMotion/HumanF@Run01_Forward [RM].fbx
+  artifactKey: Guid(03bf1c96adac62b46a0e488a76375af9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Female/Movement/Run/RootMotion/HumanF@Run01_Forward [RM].fbx using Guid(03bf1c96adac62b46a0e488a76375af9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '601a80029eba007fe896190f13837455') in 0.0450418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_Backward [RM].fbx
+  artifactKey: Guid(279dea3e5c907f84b8fd79b464404a01) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Walk/RootMotion/HumanM@Walk01_Backward [RM].fbx using Guid(279dea3e5c907f84b8fd79b464404a01) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e93b65cdebd97dd35e5d518f9e7ec75') in 0.0652889 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Turn/HumanM@Turn01_Right.fbx
+  artifactKey: Guid(3474edfe57da8b04799548d1b9997e7e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Turn/HumanM@Turn01_Right.fbx using Guid(3474edfe57da8b04799548d1b9997e7e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dd895cd1d6081c931c5334534bab1592') in 0.060356 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_Left.fbx
+  artifactKey: Guid(ff44bb82f0146a74fb98ea1824cae44a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Animations/Male/Movement/Walk/HumanM@Walk01_Left.fbx using Guid(ff44bb82f0146a74fb98ea1824cae44a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9d96a903eb008778d1a35c0cec4c3633') in 0.0694122 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 118
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/mushroom 2 (2) Variant.prefab
+  artifactKey: Guid(467d47d319917614c8a34ff27a5454fe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/mushroom 2 (2) Variant.prefab using Guid(467d47d319917614c8a34ff27a5454fe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4fea6c58cc3761c65de0c5a73dd7d1bb') in 0.0667371 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Rocks/PT_Ore_Rock_01_split.fbx
+  artifactKey: Guid(e011a827265c38e44baeae9310a2a9e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Rocks/PT_Ore_Rock_01_split.fbx using Guid(e011a827265c38e44baeae9310a2a9e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '777bd142e6a0d53f38a2779471891a51') in 0.0513699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Rocks/PT_Ore_Rock_01.prefab
+  artifactKey: Guid(3dd97330b2ebd884e9f796894e026064) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Rocks/PT_Ore_Rock_01.prefab using Guid(3dd97330b2ebd884e9f796894e026064) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cdeff921d4a405fa68a0f19bfd48ea98') in 0.0615718 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Accessories_T_BaseColor2.png
+  artifactKey: Guid(5c09e7f80a68ab24fa9f147e7ef1aaeb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Textures_Humans/HM_Accessories_T_BaseColor2.png using Guid(5c09e7f80a68ab24fa9f147e7ef1aaeb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '34e7a5dec0ef65f7a13dae029b5e3b1d') in 0.0653575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Fruit_Tree_01_stump.fbx
+  artifactKey: Guid(f42a2ed0c78e45643bba339ed33235d4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Meshes/Trees/PT_Fruit_Tree_01_stump.fbx using Guid(f42a2ed0c78e45643bba339ed33235d4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '74c718366b34bae933982f9bd2dc21de') in 0.0430823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/GeeZyyGames/Winter/prefab/hut.prefab
+  artifactKey: Guid(cf98c65fb9cfaa841ba13d612b6b6234) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Winter/prefab/hut.prefab using Guid(cf98c65fb9cfaa841ba13d612b6b6234) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fc239bccf306e717924aa30432768c8') in 0.07055 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bush 1 Variant.prefab
+  artifactKey: Guid(d8a60d3a6eb8649418ebb0c4e94aeed9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/bush 1 Variant.prefab using Guid(d8a60d3a6eb8649418ebb0c4e94aeed9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e07d626de63de5013696daa64e2a15a8') in 0.0675907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000277 seconds.
+  path: Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Face1.mat
+  artifactKey: Guid(054d31690a0aa2b4ca36ab9490a41860) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Face1.mat using Guid(054d31690a0aa2b4ca36ab9490a41860) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '18547ab31e244b4c515eedacefad06aa') in 0.0565778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/grass 3 (5) Variant.prefab
+  artifactKey: Guid(0b25658c1119e7a4988c21fa3e3bb409) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Nature Low-Poly Pack By TexTheMess/Nature Models/Prefabs/grass 3 (5) Variant.prefab using Guid(0b25658c1119e7a4988c21fa3e3bb409) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b0e370d24cfd597136987428d3da9850') in 0.0654229 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Rocks_mat.mat
+  artifactKey: Guid(93415edde47040648869ae6638d33ced) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Sources/Materials/PT_Rocks_mat.mat using Guid(93415edde47040648869ae6638d33ced) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '97636f6523fc6c774887ee44396ae8bf') in 0.0845934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Blink/Art/Animations/Combat/BlockingLoop.fbx
+  artifactKey: Guid(5cc53a90696edc1408fdda805eebb809) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Blink/Art/Animations/Combat/BlockingLoop.fbx using Guid(5cc53a90696edc1408fdda805eebb809) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '68216cefb28ff85e9893fab8f61b36e7') in 0.0872796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/LowPoly Environment Pack/FBX/Rock_3.fbx
+  artifactKey: Guid(f902b41e10cdd2d44aaf1ada606f5d3c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/LowPoly Environment Pack/FBX/Rock_3.fbx using Guid(f902b41e10cdd2d44aaf1ada606f5d3c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3271ffaa061fc3dab4b8b3d14f358481') in 0.0396997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanM-Basic@TurnL.controller
+  artifactKey: Guid(bcc1edf296234584eaff8be75383c157) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Kevin Iglesias/Human Animations/Unity Demo Scenes/Basic Motions Scene/Animator Controllers/HumanM-Basic@TurnL.controller using Guid(bcc1edf296234584eaff8be75383c157) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9a40328d7588986b87a7b8c50ca02fe') in 0.028592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/GeeZyyGames/Desert/LightsSettings/New Lighting Settings.lighting
+  artifactKey: Guid(33912734c18ac450ea964e120e6351ab) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GeeZyyGames/Desert/LightsSettings/New Lighting Settings.lighting using Guid(33912734c18ac450ea964e120e6351ab) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter)LightingSettings: switching bake backend from 1 to 2.
+ -> (artifact id: '2b41ee05effa9b279d16c7bf4c38f3cb') in 0.0785233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Pine_Tree_03_dead.prefab
+  artifactKey: Guid(c7827efbbf7212f42803476ce3f9d082) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Polytope Studio/Lowpoly_Environments/Prefabs/Trees/PT_Pine_Tree_03_dead.prefab using Guid(c7827efbbf7212f42803476ce3f9d082) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fafafb14e601b59003578826ff9629f') in 0.0641161 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
 AssetImportWorker is now disconnected from the server
 Process exiting
 Exiting without the bug reporter. Application will terminate with return code 0

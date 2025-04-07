@@ -9,8 +9,7 @@ public class SimpleKeyInputJump : MonoBehaviour
     private CharacterController controller;
     private Vector3 moveInput;
     private Vector3 velocity;
-    public float moveSpeed = 6f;
-    public float jumpHeight = 2f;
+    public float moveSpeed = 10f;
     public float gravity = -9.81f;
     private bool isGrounded;
     public float rotationSpeed = 2f;
@@ -35,10 +34,11 @@ public class SimpleKeyInputJump : MonoBehaviour
         {
             if (Input.GetKey(KeyCode.UpArrow))
             {
-                moveZ = moveSpeed;
-                isMovingForward = true; // Enable full movement once moving forward
+                moveZ = Input.GetAxis("Vertical") * moveSpeed;
+                isMovingForward = true;
             }
         }
+
         else
         {
             // Once moving forward, enable all directions
@@ -71,7 +71,7 @@ public class SimpleKeyInputJump : MonoBehaviour
         // Jump when space is pressed
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            velocity.y = 15f;
             characterAnimator.SetTrigger("JumpTrigger");
         }
 
